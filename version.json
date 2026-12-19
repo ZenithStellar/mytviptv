@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "3.32.4",
+  "versionCode": 160,
+  "versionName": "3.32.5",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fix: radio stations no longer go black in Picture-in-Picture or after leaving it - the station card now follows the channel through both transitions.",
-  "apkMd5": "009d04ec44d788d09f8821f5e01d2c2a"
+  "notes": "Radio stations now start and recover much faster on slow links: a progressive audio stream uses a short 1.5s start cushion and a 4s recovery cushion instead of the learned 6s/12s video values.",
+  "apkMd5": "3518cf3dffc1bb726e1f255d851c8252"
 }
