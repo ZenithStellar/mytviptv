@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "3.32.5",
+  "versionCode": 161,
+  "versionName": "3.32.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Radio stations now start and recover much faster on slow links: a progressive audio stream uses a short 1.5s start cushion and a 4s recovery cushion instead of the learned 6s/12s video values.",
-  "apkMd5": "3518cf3dffc1bb726e1f255d851c8252"
+  "notes": "Radio speed fix now comes from the channel's own learned state: the player remembers which URLs proved audio-only and caps their buffer cushion, so there is no group-name rule and video channels are untouched.",
+  "apkMd5": "89a95eca1b79a280e51a579e65e1c78d"
 }
