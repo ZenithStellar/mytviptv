@@ -33683,3 +33683,98 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/110/110.mpd
 #EXTINF:-1 tvg-id="AstroFirst" group-title="PPV" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",828 Astro First (PPV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_12/dash.mpd
+
+# --- merged from Playlist2027 (2026-12-20): 29 new verified channels ---
+#EXTINF:-1 tvg-id="astro539" group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroFootball_2024.png",814 Astro Football
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=79f4028730acca9ab8b00f26158ddb10:91febe843c08c7cc523efd827292e40e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2506/default_ott.mpd
+
+#EXTINF:-1 group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c1/TheJetixLogo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", Jetix Latino 
+https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MBC1USA.us@SD" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC GROUP" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",MBC 1 USA (1080p) [Geo-blocked]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCDramaUSA.us@SD" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="MBC GROUP" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",MBC Drama USA (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCMasrUSA.us@SD" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="MBC GROUP" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",MBC Masr USA (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tyXIHlj.png" group-title="Berita/News" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",RT News
+https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ntv.al@SD" tvg-logo="https://i.imgur.com/gtZLzxq.png" group-title="Albania" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",NTV (720p)
+https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+
+#EXTINF:-1 group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",F1 TV FAST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=505616380de706936e493fdd1c25d0b6:5b313f49c63c682236eab3357400e216
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd
+
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="MBC GROUP" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+
+#EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="Kids" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Baraem (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Movies 1 Premiere (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Movies 2 Action (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Movies 3 Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Movies 4 Family (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="Entertainment/Variety" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Series 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="Entertainment/Variety" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Series 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSports9.qa@MENA" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="BEIN" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports 9 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="BEIN" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports English 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="BEIN" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports News (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="BEIN" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports Xtra 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="BEIN" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports Xtra 2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+
+#EXTINF:-1 group-title="⭐MUSIC⭐" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.imgur.com/PozF9MT.png",1Music Russian 
+http://hz1.teleport.cc/HLS/HD.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Documentary" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet (Middle East & North Africa Feed)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Documentary" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DMAX (UK Feed)
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Documentary" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network (Middle East & North Africa Feed)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,National Geographic Wild Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",National Geographic Middle East (540p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+
+#EXTINF:-1 group-title="Anime Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png", Anime Lemonade by Animax Dubbed (Funimation/Toei Animation)
+https://gateway33.vaughnsoft.net/vl/animelemonade.m3u8
+
+#EXTINF:-1 group-title="Anime Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png", Haunted Cut by Animax Dubbed (Funimation/Ocean Dub)
+https://gateway33.vaughnsoft.net/vl/hauntedcut.m3u8
+
