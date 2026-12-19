@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "3.32.6",
+  "versionCode": 162,
+  "versionName": "3.32.7",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Radio speed fix now comes from the channel's own learned state: the player remembers which URLs proved audio-only and caps their buffer cushion, so there is no group-name rule and video channels are untouched.",
-  "apkMd5": "89a95eca1b79a280e51a579e65e1c78d"
+  "notes": "Radio: repeated buffering no longer shows the auto quality-cap toast or reselects video tracks on an audio-only station.",
+  "apkMd5": "7db61355cae704fcd984bd2c6879f2f1"
 }
