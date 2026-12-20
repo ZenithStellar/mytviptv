@@ -27,12 +27,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- fermata.m3u; then
+          if git diff --quiet -- mytviptv.m3u; then
             echo "no change"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fermata.m3u
+          git add mytviptv.m3u
           git commit -m "Sync ClearKey license_key values from assthru source"
           git push
