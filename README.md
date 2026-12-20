@@ -1,5 +1,3 @@
-# MYTV Playlist - 853 channels, every one VERIFIED PLAYABLE
-
 Full playlist restored and repaired. Nothing is assumed - every channel was
 fetched, decrypted and probed for valid video.
 
