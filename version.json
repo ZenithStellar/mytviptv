@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "3.32.7",
+  "versionCode": 163,
+  "versionName": "3.32.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Radio: repeated buffering no longer shows the auto quality-cap toast or reselects video tracks on an audio-only station.",
-  "apkMd5": "7db61355cae704fcd984bd2c6879f2f1"
+  "notes": "New Expired category under On demand keeps the [P] portal channels masked, instead of pulling them into Xtro by name.",
+  "apkMd5": "1c63e0c35eac553f8b98e94b39eee121"
 }
