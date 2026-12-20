@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "3.33.1",
+  "versionCode": 167,
+  "versionName": "3.33.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Upgrading installs now switch any saved old playlist link to the new default automatically, so the channel list keeps loading after the move.",
-  "apkMd5": "564669bcc5ec865105c2421378cb5e0e"
+  "notes": "SPORT now lists the Astro sport channels first, and they stay in SPORT instead of moving to Xtro.",
+  "apkMd5": "5a23c0e97b8123e453e8f6b0ef57073d"
 }
