@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "3.32.9",
-  "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "New Expired category under On demand: its 140 channels now stay grouped there instead of being pulled into Xtro.",
-  "apkMd5": "d5bc5e64dffa085f0252ebd4a3869fbf"
+  "versionCode": 165,
+  "versionName": "3.33.0",
+  "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
+  "notes": "Playlist and update links now point to the new location; the app keeps working with the same channels.",
+  "apkMd5": "a0ead9e500261c6c1739167810709007"
 }
