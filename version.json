@@ -2,6 +2,6 @@
   "versionCode": 163,
   "versionName": "3.32.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "New Expired category under On demand keeps the [P] portal channels masked, instead of pulling them into Xtro by name.",
+  "notes": "New Expired category under On demand: its 140 channels now stay grouped there instead of being pulled into Xtro.",
   "apkMd5": "1c63e0c35eac553f8b98e94b39eee121"
 }
