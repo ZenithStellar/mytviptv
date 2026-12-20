@@ -9,10 +9,6 @@ fetched, decrypted and probed for valid video.
 | **External (HLS / DASH / MP4)** | **622** | manifest 200 -> media type confirmed (426 HLS / 144 DASH / 52 MP4) |
 | Removed (dead) | 98 | 403 / 404 / 461 / 503 / timeout / non-media body |
 
-## Links
-
-    https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/fermata.m3u
-
 ## Why some playlists fail to play these channels
 
 1. **HTTP 403 on the CDN** - the playback layer checks the **User-Agent**.
