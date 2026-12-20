@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "3.33.3",
+  "versionCode": 169,
+  "versionName": "3.33.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixed a crash when the channel list refreshed while a search or list rebuild was in progress.",
-  "apkMd5": "089533cee8ae4e5d73618580a1a5bdef"
+  "notes": "Volume diagnostics: the diagnostics log now names the AAC decoder, audio input format and AudioTrack used on every open/rebuild, so volume swings can be traced.",
+  "apkMd5": "7a51d9d8ed0bc48a4fa366ccdcb93d4f"
 }
