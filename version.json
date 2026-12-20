@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "3.33.0",
+  "versionCode": 166,
+  "versionName": "3.33.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Playlist and update links now point to the new location; the app keeps working with the same channels.",
-  "apkMd5": "a0ead9e500261c6c1739167810709007"
+  "notes": "Upgrading installs now switch any saved old playlist link to the new default automatically, so the channel list keeps loading after the move.",
+  "apkMd5": "564669bcc5ec865105c2421378cb5e0e"
 }
