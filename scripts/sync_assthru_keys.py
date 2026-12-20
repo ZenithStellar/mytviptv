@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh ONLY the ClearKey license_key values in fermata.m3u from the
+"""Refresh ONLY the ClearKey license_key values in mytviptv.m3u from the
 assthru source.
 
 Scope is deliberately narrow:
@@ -23,7 +23,7 @@ import urllib.request
 SRC_URLS = [
     "https://tinyurl.com/assthru",
 ]
-TARGET = "fermata.m3u"
+TARGET = "mytviptv.m3u"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 
 RE_LIN = re.compile(r"[\w.-]+/dash-wv/linear/(\d+)/")
