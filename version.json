@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "3.33.7",
+  "versionCode": 173,
+  "versionName": "3.33.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "New MyTV IPTV brand mark: channels without a playlist logo now show the app's own logo in the list instead of an empty slot.",
-  "apkMd5": "558ec4cf6ad18d4d63fd2e7406e721f3"
+  "notes": "Stream resilience: a dropped connection mid-segment now resumes where it left off (Range) instead of replaying the segment head, and complete short bodies (manifests, init segments) are no longer re-opened 3 extra times. Fixes DASH channels failing with EOFException. Diagnostics now include a cause trace.",
+  "apkMd5": "408ede8bac08818b56b158ffd50e3f61"
 }
