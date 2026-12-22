@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "3.33.5",
+  "versionCode": 171,
+  "versionName": "3.33.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Channel logos: the channel list now shows each channel's logo image (tvg-logo / group-logo from the playlist), loaded in the background and cached.",
-  "apkMd5": "bc8d09ff07b729e32187bfbcbeb8b6e5"
+  "notes": "Fixed wrong channel logos: recycled list rows could keep the previous channel's logo. Every row now always binds its own channel's logo.",
+  "apkMd5": "7150f1081864edf929b2b5436cf337fc"
 }
