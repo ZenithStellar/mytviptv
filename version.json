@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "3.33.6",
+  "versionCode": 172,
+  "versionName": "3.33.7",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixed wrong channel logos: recycled list rows could keep the previous channel's logo. Every row now always binds its own channel's logo.",
-  "apkMd5": "7150f1081864edf929b2b5436cf337fc"
+  "notes": "New MyTV IPTV brand mark: channels without a playlist logo now show the app's own logo in the list instead of an empty slot.",
+  "apkMd5": "558ec4cf6ad18d4d63fd2e7406e721f3"
 }
