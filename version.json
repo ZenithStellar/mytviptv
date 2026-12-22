@@ -2,6 +2,6 @@
   "versionCode": 169,
   "versionName": "3.33.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Volume diagnostics: the diagnostics log now names the AAC decoder, audio input format and AudioTrack used on every open/rebuild, so volume swings can be traced.",
-  "apkMd5": "7a51d9d8ed0bc48a4fa366ccdcb93d4f"
+  "notes": "Channel logos: the channel list now shows each channel's logo image (tvg-logo / group-logo from the playlist), loaded in the background and cached.",
+  "apkMd5": "98a60f6035b216acb9eb85be9af238b1"
 }
