@@ -2,6 +2,6 @@
   "versionCode": 178,
   "versionName": "3.33.13",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Removed the two personal-hash presets; the default User-Agent keeps each device own installation hash across the upgrade.",
+  "notes": "Removed the two personal-hash presets; the default User-Agent keeps its own installation hash across the upgrade.",
   "apkMd5": "28720b208b268500a467c703c5a534ec"
 }
