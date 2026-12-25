@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "3.33.9",
+  "versionCode": 175,
+  "versionName": "3.33.10",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Added the OTT Navigator 1.7.7.1 user-agent presets (User agent picker) for the latest player release.",
-  "apkMd5": "8fefedb229d780be61becc89c43e0fc9"
+  "notes": "Added OTT Player 1.7.7.1 user-agent presets (User agent picker).",
+  "apkMd5": "51cf3dd88fce047ea7ef8f35aaaa8f01"
 }
