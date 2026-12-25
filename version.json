@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "3.33.11",
+  "versionCode": 177,
+  "versionName": "3.33.12",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Default User-Agent is now OTT Navigator 1.7.7.1 with a verified installation hash, and OTT Player 1.7.7.1 presets were added with a verified installation hash.",
-  "apkMd5": "194e90a16c43a6a2267a495a77a838ce"
+  "notes": "The default User-Agent now uses a per-install hash generated on each device (like the real OTT Navigator app) plus the device Android version, so every user looks like their own install instead of sharing one hash.",
+  "apkMd5": "ae7a8fe19dfa0115a332b55606db4b1d"
 }
