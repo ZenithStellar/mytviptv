@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "3.33.18",
+  "versionCode": 184,
+  "versionName": "3.33.19",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Favourites fix: starring is now per entry (name + stream) instead of per stream URL, and duplicate rows that shared one stream across playlists are dropped, so unfavouriting one channel no longer clears the star on another channel with the same name.",
-  "apkMd5": "efaee836293c8d8f32ee4059627b6610"
+  "notes": "New RECENT category pinned under FAVOURITES: the last 5 channels you opened, most recent first.",
+  "apkMd5": "440dab73de5f3dfd3b4a87b8d137618e"
 }
