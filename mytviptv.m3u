@@ -1,5 +1,6 @@
 #EXTM3U
 
+#EXTM3U
 #EXTINF:-1 tvg-id="astro609" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroDaebak.png",393 Astro Daebak (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -24555,6 +24556,50 @@ http://88.212.15.19/live/mb_hits/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Music_Box_Sexy_2025.svg/revision/latest/scale-to-width-down/300?cb=20251114212456",Music Box Sexy
 http://88.212.15.19/live/mb_sexy/index.m3u8
 
+#EXTINF:-1 group-title="Music",IbizaTV
+https://wahyu1ptv.pages.dev/Ibiza.m3u8
+
+#EXTINF:-1 group-title="Music",K-POP TV
+#EXTVLCOPT:http-user-agent=OTTNavigator/1.7.1.6 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://live.24hrkpop.com/hls/3/stream.m3u8
+
+#EXTINF:-1 group-title="Music",MTV Hits
+http://iptv.prosto.tv:7000/ch126/video.m3u8
+
+#EXTINF:-1 group-title="Music",Now 70s
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",NOW 80S
+https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",NOW ROCK
+https://amg01076-amg01076c3-mytvsuper-apac-7835.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s-mytvsuperapac/playlist.m3u8?ads.did=&ads.dnt=0&ads.us_privacy=0&ads.app_domain=&ads.app_name=myTV%20SUPER
+
+#EXTINF:-1 group-title="Music",NOW ROCK 90S
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",RELOAD MUSIC
+http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
+
+#EXTINF:-1 group-title="Music",Song TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://cdnjkt913.transvision.co.id:1000/live/master/100/4028c685840ff0490184560acf62436a/manifest.mpd
+
+#EXTINF:-1 group-title="Music",SPIRIT TV
+https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+
+#EXTINF:-1 group-title="Music",Stingray Hit List
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1388&livestream=1&live=1&app_bundle=com.plexapp.android&did=62274240-07e7-5d94-8dc8-ef68cf19e175&app_domain=app.plex.tv&app_name=plex&h=&w=&custom4=plex&gdpr=0&device_make=&device_model=&coppa=1&us_privacy=1---&custom_6=Xuew2uGdQ_xypyxEMpTm&custom_7=61aaa014784a2161d3caf7fd&is_lat=0
+
+#EXTINF:-1 group-title="Music",Stingray Remember The '80s
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1387&livestream=1&live=1&app_bundle=com.plexapp.android&did=62274240-07e7-5d94-8dc8-ef68cf19e175&app_domain=app.plex.tv&app_name=plex&h=&w=&custom4=plex&gdpr=0&device_make=&device_model=&coppa=1&us_privacy=1---&custom_6=Xuew2uGdQ_xypyxEMpTm&custom_7=61aa9f50784a2161d3caf7fb&is_lat=0
+
+#EXTINF:-1 group-title="Music",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",XITE Hits
+https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.tc_string=%7BTC_STRING%7D&ads.coppa=0
+
 #EXTINF:-1 group-title="Radio Indonesia",ID | 100 8 Insania FM Makassar
 https://stream-sg1.galuhmedia.co.id/listen/insaniamakassar/1008makassar
 
@@ -25133,6 +25178,39 @@ https://radioislamindonesia.com/tarbiyah.mp3?_=1
 
 #EXTINF:-1 group-title="Radio Indonesia",ID | Tarbiyah Sunnah
 https://radioislamindonesia.com/tarbiyah.mp3
+
+#EXTINF:-1 group-title="Radio Indonesia",Ardan Radio Bandung
+https://n15.rcs.revma.com/ugpyzu9n5k3vv?rj-ttl=5&rj-tok=AAABmDGUs7cAw6dhoajf1Wk4kg
+
+#EXTINF:-1 group-title="Radio Indonesia",Hard Rock FM Surabaya
+http://stream.radiojar.com/yg8ne2v80k8uv
+
+#EXTINF:-1 group-title="Radio Indonesia",i-iRadio Medan
+https://stream.radiojar.com/hkuevehswk8uv
+
+#EXTINF:-1 group-title="Radio Indonesia",i-Radio Bandung
+https://stream.radiojar.com/u6ppe6hswk8uv
+
+#EXTINF:-1 group-title="Radio Indonesia",i-Radio Banjarmasin
+https://stream.radiojar.com/qfqd2aw80k8uv
+
+#EXTINF:-1 group-title="Radio Indonesia",i-Radio Jakarta
+https://n06.radiojar.com/4ywdgup3bnzuv?rj-ttl=5&rj-tok=AAABkpgfN-4Aa0hCvbo_2Vwz6w
+
+#EXTINF:-1 group-title="Radio Indonesia",i-Radio Makasar
+https://stream.radiojar.com/seqmzfeu5k8uv
+
+#EXTINF:-1 group-title="Radio Indonesia",Suara Surabaya FM
+https://ssfm.siar.us/ssfm/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="Radio Indonesia",Hard Rock FM Surabaya
+https://stream.radiojar.com/yg8ne2v80k8uv
+
+#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png" group-title="Radio Indonesia",i-Radio Jogja
+https://stream.radiojar.com/hnf2cbv80k8uv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="Radio Indonesia",Hard Rock FM Bali
+https://stream.radiojar.com/9k28wsbu5k8uv
 
 #EXTINF:-1 tvg-id="501.astro" tvg-name="AWANI HD" ch-number="501" group-title="News & Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/84_144.png",501 Awani (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=6f06f3b3cf7cbad0cc8b21e2c94dfb10:525510cfa634bd630af8c95fa93576ca
@@ -27015,6 +27093,39 @@ https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-chan
 #EXTINF:-1 tvg-logo="https://imageresizer.static9.net.au/FAvbwG4AstAvoVQfcmUI1PgACC0=/1920x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F04%2F685330%2Fcroppedlogo-5.png" group-title="Australia",Mystery & Paranormal-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-mystery-and-paranormal-nsa.m3u8
 
+#EXTINF:-1 group-title="Australia",2. ABC TV
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/1ead6af29a8c4434a70db196b8628580/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (ACT)
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/7e1cd32d1ec24845bf7bf3d9c60704e6/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (NT)
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/49ebe5cc7d7a46ba815b03bcf5096320/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (QLD)
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/917a468746ad4cabb51d53924b5da23a/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (SA)
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/40b3a06bd98a4c3b881ea030ca075b96/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (TAS)
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/a8373041e74347f2a995eb7ed429d3c6/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (VIC)
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/1b68b3eaa49b4d939a926bceab9d376a/index.mpd
+
+#EXTINF:-1 group-title="Australia",2. ABC TV (WA)
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7776b422c7794bc7a6cd51849857b132/index.mpd
+
+#EXTINF:-1 group-title="Australia",22. ABC Family (7.30pm-4.00am AEST)
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/37140e68f8124d45a0dc673d3a34af11/index.mpd
+
+#EXTINF:-1 group-title="Australia",23. ABC Entertains
+https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/4e08e6a57a334d0bb1cb2fc80532861c/index.mpd
+
+#EXTINF:-1 group-title="Australia",24. ABC News
+https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/64baf190a85c4fdd9f67d5a3c856876d/index.mpd
+
 #EXTINF:-1 tvg-id="10Bold.au@Sydney" tvg-logo="https://i.imgur.com/2xglh33.png" group-title="Australia Digital",10 Bold (1080p)
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 
@@ -28240,149 +28351,149 @@ https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 group-title="Canada",Wired2Fish TV
 https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
 
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="CCTV & China Province Channel",CCTV1
+#EXTINF:-1 group-title="Chile",Modern Marvels
+https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
+
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="China",CCTV1
 http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="CCTV & China Province Channel",CCTV10
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="China",CCTV10
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="CCTV & China Province Channel",CCTV11
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="China",CCTV11
 http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://live.fanmingming.cn/tv/CCTV12.png" group-title="CCTV & China Province Channel",CCTV12
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://live.fanmingming.cn/tv/CCTV12.png" group-title="China",CCTV12
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png" group-title="CCTV & China Province Channel",CCTV13
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png" group-title="China",CCTV13
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="CCTV & China Province Channel",CCTV14
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="China",CCTV14
 http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="CCTV & China Province Channel",CCTV15
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="China",CCTV15
 http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="CCTV & China Province Channel",CCTV16
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="China",CCTV16
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="CCTV & China Province Channel",CCTV17
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="China",CCTV17
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="CCTV & China Province Channel",CCTV2
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="China",CCTV2
 http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://live.fanmingming.cn/tv/CCTV3.png" group-title="CCTV & China Province Channel",CCTV3
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://live.fanmingming.cn/tv/CCTV3.png" group-title="China",CCTV3
 http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="CCTV & China Province Channel",CCTV4
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="China",CCTV4
 http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="CCTV & China Province Channel",CCTV5
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="China",CCTV5
 http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="CCTV & China Province Channel",CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="China",CCTV5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="CCTV & China Province Channel",CCTV6
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="China",CCTV6
 http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://live.fanmingming.cn/tv/CCTV7.png" group-title="CCTV & China Province Channel",CCTV7
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://live.fanmingming.cn/tv/CCTV7.png" group-title="China",CCTV7
 http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="CCTV & China Province Channel",CCTV8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="China",CCTV8
 http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="CCTV & China Province Channel",CCTV9
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="China",CCTV9
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-id="Dragon.TV.Intl.sg" tvg-name="Dragon TV" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%279618808%27&EntityType=%27Item%27&EntityId=%27571966%27&Width=1920&Height=1080" group-title="CCTV & China Province Channel" ,Dragon TV
+#EXTINF:-1 tvg-id="Dragon.TV.Intl.sg" tvg-name="Dragon TV" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%279618808%27&EntityType=%27Item%27&EntityId=%27571966%27&Width=1920&Height=1080" group-title="China" ,Dragon TV
 http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://www.tvchinese.net/uploads/tv/zhejiangtv.jpg" group-title="CCTV & China Province Channel",Zhejiang TV
+#EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://www.tvchinese.net/uploads/tv/zhejiangtv.jpg" group-title="China",Zhejiang TV
 http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 
-#EXTINF:-1 tvg-id="Dragon.TV.Intl.sg" tvg-name="Dragon TV" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%279618808%27&EntityType=%27Item%27&EntityId=%27571966%27&Width=1920&Height=1080" group-title="CCTV & China Province Channel" ,DRAGON TV FHD (MYTV Feed)
+#EXTINF:-1 tvg-id="Dragon.TV.Intl.sg" tvg-name="Dragon TV" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%279618808%27&EntityType=%27Item%27&EntityId=%27571966%27&Width=1920&Height=1080" group-title="China" ,DRAGON TV FHD (MYTV Feed)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "9kO6kgTrunpf/Tlwz7x5TA", "kid": "nWoTkVjdH82AfRz8hmfpZQ"}], "type": "temporary"}
 #KODIPROP:inputstream.adaptive.license_key=9d6a139158dd1fcd807d1cfc8667e965:f643ba9204ebba7a5ffd3970cfbc794c
 https://php.946985.filegear-sg.me/mytv265.php?id=DTV
 
-#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="CCTV & China Province Channel",JIANGSU TV FHD (Streaming Feed)
+#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="China",JIANGSU TV FHD (Streaming Feed)
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 
-#EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://www.tvchinese.net/uploads/tv/zhejiangtv.jpg" group-title="CCTV & China Province Channel",ZHEJIANG TV (MYTV Feed)
+#EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://www.tvchinese.net/uploads/tv/zhejiangtv.jpg" group-title="China",ZHEJIANG TV (MYTV Feed)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8799940a2a97f5eb997753983be48fe5:53c4b68330f10e5507d3c0647703031e
 https://php.946985.filegear-sg.me/mytv265.php?id=ZJTV
 
-#EXTINF:-1 tvg-id="Shenzen.id" tvg-name="Shenzen TV" tvg-logo="https://gbaike-image.cdn.bcebos.com/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1" group-title="CCTV & China Province Channel",SHENZEN TV (MYTV Feed)
+#EXTINF:-1 tvg-id="Shenzen.id" tvg-name="Shenzen TV" tvg-logo="https://gbaike-image.cdn.bcebos.com/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1" group-title="China",SHENZEN TV (MYTV Feed)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a265a47191734322dc32596c771887cc:5d19d055e814b3fcc521afe772ecf110
 https://php.946985.filegear-sg.me/mytv265.php?id=SZTV
 
-#EXTINF:-1 tvg-id="Anhui TV" tvg-name="Anhui TV" group-title="CCTV & China Province Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/39/Anhui_Television.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Anhui TV
+#EXTINF:-1 tvg-id="Anhui TV" tvg-name="Anhui TV" group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/39/Anhui_Television.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Anhui TV
 https://php.946985.filegear-sg.me/mytv265.php?id=AHTV
 
-#EXTINF:-1 tvg-id="Hunan.International.sg" tvg-name="Hunan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f5/HNTV_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="CCTV & China Province Channel" group-title="CCTV & China Province Channel",Hunan TV
+#EXTINF:-1 tvg-id="Hunan.International.sg" tvg-name="Hunan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f5/HNTV_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="China" group-title="CCTV & China Province Channel",Hunan TV
 https://php.946985.filegear-sg.me/mytv265.php?id=HNTV
 
-#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="CCTV & China Province Channel",Jiangsu TV
+#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="China",Jiangsu TV
 https://php.946985.filegear-sg.me/mytv265.php?id=JSTV
 
-#EXTINF:-1 group-title="Chile",Modern Marvels
-https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
-
-#EXTINF:-1 group-title="CHINA",CCTV 10
+#EXTINF:-1 group-title="China",CCTV 10
 http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 11
+#EXTINF:-1 group-title="China",CCTV 11
 http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 12
+#EXTINF:-1 group-title="China",CCTV 12
 http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 16 BASKET
+#EXTINF:-1 group-title="China",CCTV 16 BASKET
 http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 17
+#EXTINF:-1 group-title="China",CCTV 17
 http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 5+
+#EXTINF:-1 group-title="China",CCTV 5+
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 5+ (CHN)
+#EXTINF:-1 group-title="China",CCTV 5+ (CHN)
 http://125.227.210.55:8177/VideoInput/play.ts
 
-#EXTINF:-1 group-title="CHINA",CCTV 7
+#EXTINF:-1 group-title="China",CCTV 7
 http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 8K
+#EXTINF:-1 group-title="China",CCTV 8K
 http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV 9
+#EXTINF:-1 group-title="China",CCTV 9
 http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV FOOTBALL
+#EXTINF:-1 group-title="China",CCTV FOOTBALL
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV-4
+#EXTINF:-1 group-title="China",CCTV-4
 http://74.91.26.218:82/live/cctv4hd.m3u8
 
-#EXTINF:-1 group-title="CHINA",CCTV-5
+#EXTINF:-1 group-title="China",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
 
-#EXTINF:-1 group-title="CHINA",CCTV4K
+#EXTINF:-1 group-title="China",CCTV4K
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV5 HD
+#EXTINF:-1 group-title="China",CCTV5 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
 
-#EXTINF:-1 group-title="CHINA",CCTV5 PLUS
+#EXTINF:-1 group-title="China",CCTV5 PLUS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 http://107.150.60.122/live/cctv5p.m3u8
 
@@ -28438,55 +28549,55 @@ http://69.30.245.50/live/cctv13.m3u8
 #EXTINF:-1 tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" tvg-id="itzplay.id" group-title="China",CCTV 15
 http://69.30.245.50/live/cctv15.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/CCTV-1_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV1
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/CCTV-1_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV1
 http://107.150.60.122/live/cctv1hd.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/c/ce/CCTV-2_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV2
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/c/ce/CCTV-2_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV2
 http://107.150.60.122/live/cctv2hd.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/75/CCTV-3_logo_2001-2010.png/revision/latest/scale-to-width-down/985?cb=20230104104521&path-prefix=vi",CCTV3
+#EXTINF:-1 group-title="China" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/75/CCTV-3_logo_2001-2010.png/revision/latest/scale-to-width-down/985?cb=20230104104521&path-prefix=vi",CCTV3
 http://107.150.60.122/live/cctv3hd.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://i.namu.wiki/i/Wo8J6-ptBDTqdGyat5vrec4EwHlnTXCvzHW6yrEiRO38AWD4Jd3GWHpeos0UGJYyJ4FFTAv291GQgnwjP8LU_A.svg",CCTV4
+#EXTINF:-1 group-title="China" tvg-logo="https://i.namu.wiki/i/Wo8J6-ptBDTqdGyat5vrec4EwHlnTXCvzHW6yrEiRO38AWD4Jd3GWHpeos0UGJYyJ4FFTAv291GQgnwjP8LU_A.svg",CCTV4
 http://107.150.60.122/live/cctv4hd.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/4/49/CCTV-8_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV8
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/4/49/CCTV-8_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV8
 http://107.150.60.122/live/cctv8.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://static.wikia.nocookie.net/happy-heroes/images/c/c8/CCTV-14_Logo.png/revision/latest?cb=20201002050804",CCTV14
+#EXTINF:-1 group-title="China" tvg-logo="https://static.wikia.nocookie.net/happy-heroes/images/c/c8/CCTV-14_Logo.png/revision/latest?cb=20201002050804",CCTV14
 http://107.150.60.122/live/cctv14hd.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/CCTV_channel_15.svg/250px-CCTV_channel_15.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV15
+#EXTINF:-1 group-title="China" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/CCTV_channel_15.svg/250px-CCTV_channel_15.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV15
 http://107.150.60.122/live/cctv15.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/3/33/CCTV-5_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV5
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/3/33/CCTV-5_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV5
 http://107.150.60.122/live/cctv5hd.m3u8
 
-#EXTINF:-1 group-title="China Channel",CCTV6
+#EXTINF:-1 group-title="China",CCTV6
 http://107.150.60.122/live/cctv6.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e8109726-9708-48ac-b7ae-68e564aa6843/df1t98l-7301def1-eabe-4ed4-aa50-d8bf68b178b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lODEwOTcyNi05NzA4LTQ4YWMtYjdhZS02OGU1NjRhYTY4NDMvZGYxdDk4bC03MzAxZGVmMS1lYWJlLTRlZDQtYWE1MC1kOGJmNjhiMTc4YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.C656mFhgMNyNxw4AhUnimL_4BgW7ISXQR14LXMgEtXA",CCTV7
+#EXTINF:-1 group-title="China" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e8109726-9708-48ac-b7ae-68e564aa6843/df1t98l-7301def1-eabe-4ed4-aa50-d8bf68b178b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lODEwOTcyNi05NzA4LTQ4YWMtYjdhZS02OGU1NjRhYTY4NDMvZGYxdDk4bC03MzAxZGVmMS1lYWJlLTRlZDQtYWE1MC1kOGJmNjhiMTc4YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.C656mFhgMNyNxw4AhUnimL_4BgW7ISXQR14LXMgEtXA",CCTV7
 http://107.150.60.122/live/cctv7.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/1/11/CCTV-9_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV9
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/1/11/CCTV-9_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV9
 http://107.150.60.122/live/cctv9.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/66/CCTV_channel_11.svg/250px-CCTV_channel_11.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV11
+#EXTINF:-1 group-title="China" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/66/CCTV_channel_11.svg/250px-CCTV_channel_11.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV11
 http://107.150.60.122/live/cctv11.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://i.namu.wiki/i/TQuzhQVx38EUjeErYm2DxuzsZYTScHKMQigIhIwJJfoFdvJixxSUGCNI-r-SzTcPLFbPi8Dvbja8CtWzE5xYqQ.svg",CCTV12
+#EXTINF:-1 group-title="China" tvg-logo="https://i.namu.wiki/i/TQuzhQVx38EUjeErYm2DxuzsZYTScHKMQigIhIwJJfoFdvJixxSUGCNI-r-SzTcPLFbPi8Dvbja8CtWzE5xYqQ.svg",CCTV12
 http://107.150.60.122/live/cctv12.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/CCTV-13_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV13
+#EXTINF:-1 group-title="China" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/CCTV-13_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV13
 http://107.150.60.122/live/cctv13.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://p4.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/21/1647848501711_626.png",CCTV16
+#EXTINF:-1 group-title="China" tvg-logo="https://p4.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/21/1647848501711_626.png",CCTV16
 http://107.150.60.122/live/cctv16.m3u8
 
-#EXTINF:-1 group-title="China Channel" tvg-logo="https://dn721904.ca.archive.org/0/items/cctv-17-logo/CCTV-17.png",CCTV17
+#EXTINF:-1 group-title="China" tvg-logo="https://dn721904.ca.archive.org/0/items/cctv-17-logo/CCTV-17.png",CCTV17
 http://107.150.60.122/live/cctv17.m3u8
 
-#EXTINF:-1 tvg-id="" ch-number="317" group-title="Chinese",131 TVB Entertainment News (rasmi)
+#EXTINF:-1 tvg-id="" ch-number="317" group-title="China",131 TVB Entertainment News (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28494,11 +28605,11 @@ http://107.150.60.122/live/cctv17.m3u8
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_ott.mpd
 
-#EXTINF:-1 tvg-id="Drama Hotpot.my" group-title="Chinese" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/01fc21DramaHotpot.png",133 DRAMA HOTPOT
+#EXTINF:-1 tvg-id="Drama Hotpot.my" group-title="China" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/01fc21DramaHotpot.png",133 DRAMA HOTPOT
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
 
-#EXTINF:-1 tvg-id="astro355" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/IQIYI_2022.png" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_chinese-favourites.png",300 iQIYI HD (rasmi)
+#EXTINF:-1 tvg-id="astro355" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/IQIYI_2022.png" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_chinese-favourites.png",300 iQIYI HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28506,7 +28617,7 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro425" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_Classic_2022.png",305 TVB Classic HD (rasmi)
+#EXTINF:-1 tvg-id="astro425" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_Classic_2022.png",305 TVB Classic HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28514,7 +28625,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_primary.mpd
 
-#EXTINF:-1 tvg-id="306.astro" group-title="Chinese" tvg-logo="https://i.ibb.co/spkP9RTz/Astro-AEC-2024.png" ch-number="306",306 AEC HD (rasmi)
+#EXTINF:-1 tvg-id="306.astro" group-title="China" tvg-logo="https://i.ibb.co/spkP9RTz/Astro-AEC-2024.png" ch-number="306",306 AEC HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28522,7 +28633,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SIMPLE Build/UKQ1.240805.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6950.85 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2400/default_ott.mpd
 
-#EXTINF:-1 tvg-id="astro134" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Celestial_HD_v1.png",309 Celestial Movies HD (rasmi)
+#EXTINF:-1 tvg-id="astro134" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Celestial_HD_v1.png",309 Celestial Movies HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28530,7 +28641,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2400/default_ott.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro203" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_Jade_v3.png",310 TVB Jade (rasmi)
+#EXTINF:-1 tvg-id="astro203" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_Jade_v3.png",310 TVB Jade (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28538,7 +28649,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2600/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro424" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Cti_v1.png",316 CTI Asia HD (rasmi)
+#EXTINF:-1 tvg-id="astro424" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Cti_v1.png",316 CTI Asia HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28546,7 +28657,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2600/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5017/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro427" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVBE_v1.png",317 TVB Entertainment News HD (rasmi)
+#EXTINF:-1 tvg-id="astro427" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVBE_v1.png",317 TVB Entertainment News HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28554,7 +28665,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5017/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro187" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/CCM_v1.png",321 CCM (rasmi)
+#EXTINF:-1 tvg-id="astro187" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/CCM_v1.png",321 CCM (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28562,7 +28673,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro382" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Phoenix_v1.png",325 Phoenix Chinese Channel HD (rasmi)
+#EXTINF:-1 tvg-id="astro382" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Phoenix_v1.png",325 Phoenix Chinese Channel HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28570,7 +28681,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/400/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro43" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Phoenix_News_Info_v1.png",326 Phoenix Info News HD (rasmi)
+#EXTINF:-1 tvg-id="astro43" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Phoenix_News_Info_v1.png",326 Phoenix Info News HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28578,7 +28689,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/400/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5009/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro385" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/CCTV4_v1.png",335 CCTV4 HD (rasmi)
+#EXTINF:-1 tvg-id="astro385" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/CCTV4_v1.png",335 CCTV4 HD (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28586,7 +28697,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5009/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro618" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/MangoTV_26.png",336 Mango TV (rasmi)
+#EXTINF:-1 tvg-id="astro618" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/MangoTV_26.png",336 Mango TV (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28594,7 +28705,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5607/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro619" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/UPandaTV_26.png",337 U Panda TV (rasmi)
+#EXTINF:-1 tvg-id="astro619" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/UPandaTV_26.png",337 U Panda TV (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28602,7 +28713,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5607/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5608/default_primary.mpd
 
-#EXTINF:-1 tvg-id="CCTV4" ch-number="335" tvg-name="CCTV4 HD" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/CCTV4_v1.png",CCTV4 HD (rasmi)
+#EXTINF:-1 tvg-id="CCTV4" ch-number="335" tvg-name="CCTV4 HD" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/CCTV4_v1.png",CCTV4 HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=db1a338f71d40186f5997cb085bb3f10:8425690c4844fbb01b5eae706bc2f7c6
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28611,7 +28722,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5608/default_primary.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_ott.mpd
 
-#EXTINF:-1 tvg-id="333.astro" tvg-name="HUA HEE DAI HD" group-title="Chinese" tvg-logo="https://i.ibb.co/Hfs1srYQ/Astro-Hua-Hee-Dai-2024.png" ch-number="333",HUA HEE DAI HD (rasmi)
+#EXTINF:-1 tvg-id="333.astro" tvg-name="HUA HEE DAI HD" group-title="China" tvg-logo="https://i.ibb.co/Hfs1srYQ/Astro-Hua-Hee-Dai-2024.png" ch-number="333",HUA HEE DAI HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=60507ef0dc9c813d5f8c7b2229412f10:c8a0f7e69bb31dfd475da26fc6c6003b
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28620,7 +28731,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2308/default_ott.mpd
 
-#EXTINF:-1 tvg-id="300" tvg-name="iQIYI" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/355_144.png" group-title="Chinese" tvg-logo="https://iili.io/1NBqWx.png",iQIYI (rasmi)
+#EXTINF:-1 tvg-id="300" tvg-name="iQIYI" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/355_144.png" group-title="China" tvg-logo="https://iili.io/1NBqWx.png",iQIYI (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28628,7 +28739,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2308/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_ott.mpd
 
-#EXTINF:-1 group-title="Chinese" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-128,Mango TV (rasmi)
+#EXTINF:-1 group-title="China" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-128,Mango TV (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28636,7 +28747,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5607/default_ott.mpd
 
-#EXTINF:-1 tvg-id="325.astro" tvg-name="PHOENIX HD" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Phoenix_v1.png" ch-number="325",PHOENIX HD (rasmi)
+#EXTINF:-1 tvg-id="325.astro" tvg-name="PHOENIX HD" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Phoenix_v1.png" ch-number="325",PHOENIX HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=517c308ef6419b1767e9ae710c897710:fd6be1cea9fa23c98f20f1b2abcae276
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28645,7 +28756,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5607/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/400/default_ott.mpd
 
-#EXTINF:-1 tvg-id="326.astro" tvg-name="PHOENIX NEWS HD" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Phoenix_News_Info_v1.png" ch-number="326",PHOENIX NEWS HD (rasmi)
+#EXTINF:-1 tvg-id="326.astro" tvg-name="PHOENIX NEWS HD" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Phoenix_News_Info_v1.png" ch-number="326",PHOENIX NEWS HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=9729558a9bff8d94774bfa2f019a1310:8b9eb7ab7196a425d9ab618a5c9f99d9
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28654,7 +28765,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/400/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5009/default_ott.mpd
 
-#EXTINF:-1 tvg-id="TVBClassic" group-title="Chinese" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png",TVB Classic (rasmi)
+#EXTINF:-1 tvg-id="TVBClassic" group-title="China" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png",TVB Classic (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28662,7 +28773,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5009/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_ott.mpd
 
-#EXTINF:-1 tvg-id="319.astro" tvg-name="TVB XING HE HD" group-title="Chinese" tvg-logo="https://aqfadtv.xyz/logos/TVBXingHe.png" ch-number="319",TVB XING HE HD (rasmi)
+#EXTINF:-1 tvg-id="319.astro" tvg-name="TVB XING HE HD" group-title="China" tvg-logo="https://aqfadtv.xyz/logos/TVBXingHe.png" ch-number="319",TVB XING HE HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=e36e0cbdef0677b48dba5c63e8caaf10:ecfb454b2f3e238c5b5dc196e4f91fb8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28671,7 +28782,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/401/default_ott.mpd
 
-#EXTINF:-1 tvg-id="310.astro" tvg-chno="301" tvg-name="TVBJ" group-title="Chinese" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,TVBJ (rasmi)
+#EXTINF:-1 tvg-id="310.astro" tvg-chno="301" tvg-name="TVBJ" group-title="China" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,TVBJ (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=fe1219019a9f36cdef347088e592ca10:cb9e1a122ed1c6445f7d3fd2162358f1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28680,7 +28791,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/401/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2600/default_ott.mpd
 
-#EXTINF:-1 tvg-id="320.astro" tvg-name="TVBS ASIA HD" group-title="Chinese" tvg-logo="https://aqfadtv.xyz/logos/TVBSAsia.png" ch-number="320",TVBS ASIA HD (rasmi)
+#EXTINF:-1 tvg-id="320.astro" tvg-name="TVBS ASIA HD" group-title="China" tvg-logo="https://aqfadtv.xyz/logos/TVBSAsia.png" ch-number="320",TVBS ASIA HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=e76a89a1e23f8f7b828f4dbdc2d09a10:346f0f60cbd7591e1ae72ca589157bb1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -28689,7 +28800,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2600/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/402/default_ott.mpd
 
-#EXTINF:-1 group-title="Chinese" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-128,U-Panda TV (rasmi)
+#EXTINF:-1 group-title="China" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-128,U-Panda TV (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28697,7 +28808,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/402/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5608/default_ott.mpd
 
-#EXTINF:-1 tvg-id="" ch-number="317" group-title="Chinese",131 TVB Entertainment News (rasmi)
+#EXTINF:-1 tvg-id="" ch-number="317" group-title="China",131 TVB Entertainment News (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -28705,25 +28816,25 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5608/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 http://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_ott.mpd
 
-#EXTINF:-1 tvg-id="TVBClassic" group-title="Chinese" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png",TVB Classic (rasmi)
+#EXTINF:-1 tvg-id="TVBClassic" group-title="China" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png",TVB Classic (rasmi)
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=071448690a0ec9b27eb2c1a7d5e03010:933ae273b166baa8fb203eef1a7adbdf
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 http://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_ott.mpd
 
-#EXTINF:-1 tvg-id="astro383" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_XingHe_v1.png",319 TVB Xing He HD (rasmi)
+#EXTINF:-1 tvg-id="astro383" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVB_XingHe_v1.png",319 TVB Xing He HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e36e0cbdef0677b48dba5c63e8caaf10:ecfb454b2f3e238c5b5dc196e4f91fb8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/401/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro384" group-title="Chinese" tvg-logo="https://linear-poster.astro.com.my/prod/logo/TVBS_v1.png",320 TVBS Asia HD (rasmi)
+#EXTINF:-1 tvg-id="astro384" group-title="China" tvg-logo="https://linear-poster.astro.com.my/prod/logo/TVBS_v1.png",320 TVBS Asia HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e76a89a1e23f8f7b828f4dbdc2d09a10:346f0f60cbd7591e1ae72ca589157bb1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/402/default_primary.mpd
 
-#EXTINF:-1 tvg-id="astro158" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png",308 Astro QJ Feed 3
+#EXTINF:-1 tvg-id="astro158" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png",308 Astro QJ Feed 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -28733,7 +28844,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/402/default_primary.mpd
 #EXTVLCOPT:http-continuous=true
 http://31.42.176.223/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-id="astro158" group-title="Chinese" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png",307 Astro QJ
+#EXTINF:-1 tvg-id="astro158" group-title="China" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png",307 Astro QJ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=89de71cf39be0946dec828edff84d010:9d5e036094bb77cbaf8867d3272c66d0
@@ -30283,13 +30394,13 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/in
 #EXTINF:-1 group-title="India",Aastha Tamil (480p)
 https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="INDIA",Bangla
+#EXTINF:-1 group-title="India",Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 
-#EXTINF:-1 group-title="INDIA",Hare Krsna
+#EXTINF:-1 group-title="India",Hare Krsna
 https://hktv.harekrsnatv.com/HKTV/HKWebApp/manifest.mpd
 
-#EXTINF:-1 group-title="INDIA",Zee 24 Ghanta
+#EXTINF:-1 group-title="India",Zee 24 Ghanta
 https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
 
 #EXTINF:-1 tvg-id="astro365" group-title="Indian" tvg-logo="http://linear-poster.astro.com.my/prod/logo/ColorsHindi2025.png" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_indian-favourites.png",116 Colors Hindi HD (rasmi)
@@ -30961,39 +31072,6 @@ http://caonima.898757.xyz/l/yrruPgbidmacT578NEmL-tus8ziNd8w03-hse3Q0htaVrHNjOe8N
 #EXTINF:-1 group-title="International",San Marino RTV Sport (720p)
 https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 
-#EXTINF:-1 group-title="Internet Radio",Ardan Radio Bandung
-https://n15.rcs.revma.com/ugpyzu9n5k3vv?rj-ttl=5&rj-tok=AAABmDGUs7cAw6dhoajf1Wk4kg
-
-#EXTINF:-1 group-title="Internet Radio",Hard Rock FM Surabaya
-http://stream.radiojar.com/yg8ne2v80k8uv
-
-#EXTINF:-1 group-title="Internet Radio",i-iRadio Medan
-https://stream.radiojar.com/hkuevehswk8uv
-
-#EXTINF:-1 group-title="Internet Radio",i-Radio Bandung
-https://stream.radiojar.com/u6ppe6hswk8uv
-
-#EXTINF:-1 group-title="Internet Radio",i-Radio Banjarmasin
-https://stream.radiojar.com/qfqd2aw80k8uv
-
-#EXTINF:-1 group-title="Internet Radio",i-Radio Jakarta
-https://n06.radiojar.com/4ywdgup3bnzuv?rj-ttl=5&rj-tok=AAABkpgfN-4Aa0hCvbo_2Vwz6w
-
-#EXTINF:-1 group-title="Internet Radio",i-Radio Makasar
-https://stream.radiojar.com/seqmzfeu5k8uv
-
-#EXTINF:-1 group-title="Internet Radio",Suara Surabaya FM
-https://ssfm.siar.us/ssfm/live/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="Internet Radio",Hard Rock FM Surabaya
-https://stream.radiojar.com/yg8ne2v80k8uv
-
-#EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png" group-title="Internet Radio",i-Radio Jogja
-https://stream.radiojar.com/hnf2cbv80k8uv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="Internet Radio",Hard Rock FM Bali
-https://stream.radiojar.com/9k28wsbu5k8uv
-
 #EXTINF:-1 group-title="Ion Group" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/ION_Mystery_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION Mysteries (B)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bhoomtv.me/
@@ -31452,39 +31530,6 @@ https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kenya",Inooro TV
 https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
 
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/1ead6af29a8c4434a70db196b8628580/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (ACT)
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/7e1cd32d1ec24845bf7bf3d9c60704e6/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (NT)
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/49ebe5cc7d7a46ba815b03bcf5096320/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (QLD)
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/917a468746ad4cabb51d53924b5da23a/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (SA)
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/40b3a06bd98a4c3b881ea030ca075b96/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (TAS)
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/a8373041e74347f2a995eb7ed429d3c6/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (VIC)
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/1b68b3eaa49b4d939a926bceab9d376a/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",2. ABC TV (WA)
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7776b422c7794bc7a6cd51849857b132/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",22. ABC Family (7.30pm-4.00am AEST)
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/37140e68f8124d45a0dc673d3a34af11/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",23. ABC Entertains
-https://abc-iview-mediapackagestreams-1.akamaized.net/out/v1/4e08e6a57a334d0bb1cb2fc80532861c/index.mpd
-
-#EXTINF:-1 group-title="KitKat | Australia",24. ABC News
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/64baf190a85c4fdd9f67d5a3c856876d/index.mpd
-
 #EXTINF:-1 group-title="Korea",BBS TV (South Korea) (1080p)
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 
@@ -31521,48 +31566,48 @@ https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 group-title="Korea",KBS WORLD
 https://freem3u.xyz/api/live/play.m3u8?vid=213
 
-#EXTINF:-1 group-title="KOREA",CJ ENM
+#EXTINF:-1 group-title="Korea",CJ ENM
 https://d50a1g0nh14ou.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/CJ-ENM-prod/e91c6419_2e45_4f6c_a646_b912658d73b8/hls/playlist.m3u8
 
-#EXTINF:-1 group-title="KOREA",TBS TV Seoul
+#EXTINF:-1 group-title="Korea",TBS TV Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="KOREA",tvN
+#EXTINF:-1 group-title="Korea",tvN
 http://tv.cloudcdn.me/live.ts?channelId=132171&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-id="" tvg-name="MBC" tvg-logo="https://jejumbc.com/main/images/news/jj1.jpg" group-title="KOREA",MBC
+#EXTINF:-1 tvg-id="" tvg-name="MBC" tvg-logo="https://jejumbc.com/main/images/news/jj1.jpg" group-title="Korea",MBC
 https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QLRSp6XcqEwKHdbGSjpYTuAeI90NnVJzJX1Wp-8f6g&s=10" group-title="KOREA",JTBC Golf KR
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QLRSp6XcqEwKHdbGSjpYTuAeI90NnVJzJX1Wp-8f6g&s=10" group-title="Korea",JTBC Golf KR
 http://211.110.63.98/jtbc3sports1/_definst_/32E28CFC070F873F25913C79D8AAADBEAD1397047A173437D49BA1D34AEB6731/chunklist_w525103698.m3u8
 
-#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" group-title="KOREA",EBS 1TV (400p) [Not 24/7]
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" group-title="Korea",EBS 1TV (400p) [Not 24/7]
 https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EBS2TV.kr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" group-title="KOREA",EBS 2TV (400p) [Not 24/7]
+#EXTINF:-1 tvg-id="EBS2TV.kr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" group-title="Korea",EBS 2TV (400p) [Not 24/7]
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EBSEnglish.kr@SD" tvg-logo="https://i.imgur.com/5wLJzb0.png" group-title="KOREA",EBS English (400p) [Not 24/7]
+#EXTINF:-1 tvg-id="EBSEnglish.kr@SD" tvg-logo="https://i.imgur.com/5wLJzb0.png" group-title="Korea",EBS English (400p) [Not 24/7]
 https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SBS" tvg-logo="https://iili.io/JmoiJMN.png" group-title="KOREA",SBS
+#EXTINF:-1 tvg-id="SBS" tvg-logo="https://iili.io/JmoiJMN.png" group-title="Korea",SBS
 http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 
-#EXTINF:-1 group-title="KOREA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFVp2_GZ1MmuMNpSTC_DXOkhJuRZ6JDqgkYw&s",shinsegae shopping tv
+#EXTINF:-1 group-title="Korea" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFVp2_GZ1MmuMNpSTC_DXOkhJuRZ6JDqgkYw&s",shinsegae shopping tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://tv.garden/
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="KBSLiveCamDokDo.kr" tvg-logo="https://i.imgur.com/7mZnPO5.png" group-title="KOREA",KBS LIVECAM DOKDO
+#EXTINF:-1 tvg-id="KBSLiveCamDokDo.kr" tvg-logo="https://i.imgur.com/7mZnPO5.png" group-title="Korea",KBS LIVECAM DOKDO
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr" tvg-logo="https://i.imgur.com/NJpECmq.png" group-title="KOREA",HYUNDAI HOME SHOPPING
+#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr" tvg-logo="https://i.imgur.com/NJpECmq.png" group-title="Korea",HYUNDAI HOME SHOPPING
 https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HomeShopping.kr" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="KOREA",HOME SHOPPING
+#EXTINF:-1 tvg-id="HomeShopping.kr" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="Korea",HOME SHOPPING
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="KOREA",HYUNDAI HOME SHOPPING PLUS
+#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="Korea",HYUNDAI HOME SHOPPING PLUS
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Korean/Japan" tvg-logo="https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC.png",JTBC
@@ -31639,38 +31684,38 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd
 #EXTINF:-1 tvg-id="Arirang" group-title="Korean/Japan" tvg-logo="https://media.licdn.com/dms/image/v2/C510BAQHuQxeMo-wVMg/company-logo_200_200/company-logo_200_200/0/1630620677521/arirang_tv_logo?e=2147483647&v=beta&t=OmxDnwSFw9fLFD4F0K1doCVT8-tXgMo6N7s8Ap4lvao",Arirang HD
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",ABN TV
+#EXTINF:-1 group-title="Kr 🇰🇷",ABN TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",Arirang Radio
+#EXTINF:-1 group-title="Kr 🇰🇷",Arirang Radio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",Arirang TV
+#EXTINF:-1 group-title="Kr 🇰🇷",Arirang TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",Arirang TV UN
+#EXTINF:-1 group-title="Kr 🇰🇷",Arirang TV UN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",CJOnStyle(540p)
+#EXTINF:-1 group-title="Kr 🇰🇷",CJOnStyle(540p)
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",JTV
+#EXTINF:-1 group-title="Kr 🇰🇷",JTV
 http://61.85.197.53:1935/jtv_live/myStream/chunklist_w1542137203.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",SBS
+#EXTINF:-1 group-title="Kr 🇰🇷",SBS
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",tvN International
+#EXTINF:-1 group-title="Kr 🇰🇷",tvN International
 https://d50a1g0nh14ou.cloudfront.net/e91c6419_2e45_4f6c_a646_b912658d73b8/hls/master.m3u8
 
-#EXTINF:-1 group-title="KR 🇰🇷",tvN1
+#EXTINF:-1 group-title="Kr 🇰🇷",tvN1
 https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?
 
-#EXTINF:-1 group-title="KR 🇰🇷",tvN2
+#EXTINF:-1 group-title="Kr 🇰🇷",tvN2
 https://d21dxaer0ypwk1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6m2cy2rylsvo-ssai-prd/54ac8e25_eb5a_4f10_ba20_ffb254f0a16c/hls/playlist.m3u8?
 
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-title="Kuwait" ,Ch4Teen Documentary
@@ -31734,114 +31779,114 @@ https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manife
 #EXTINF:-1 group-title="Liga Eropa",LIVE FOOTBALL
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Ch3HDLogo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",3HD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Ch3HDLogo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",3HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9d76aea451d441a4913d4d70c4e586ab:051027a6ff54494b949ba792928e9008
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/33/33.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/Amarin_TV_HD_34_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",AmarinTVHD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/Amarin_TV_HD_34_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",AmarinTVHD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b898bb9530b4b0a97e444d1e1f8960e:dab1a7c035d94287ac64417ef809ed3b
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/34/34.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/%E0%B9%82%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%875.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CH5HD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/%E0%B9%82%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%875.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CH5HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=87db4361f7894655a4656e9c8b935a02:b025a4b950df41158a87cfc8d6f2ac34
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/5/5.mpd
 
-#EXTINF:-1 tvg-id="" group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Logo_Channel_7_HD.svg/960px-Logo_Channel_7_HD.svg.png",CH7 HD
+#EXTINF:-1 tvg-id="" group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Logo_Channel_7_HD.svg/960px-Logo_Channel_7_HD.svg.png",CH7 HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4d4426a505f64382a9841155d721cee6:0f4770219ccb4be5836a7517057e51c3
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/35/35.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Channel_8_2024.svg/250px-Channel_8_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",CH8
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Channel_8_2024.svg/250px-Channel_8_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",CH8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4a0a9dd380b4409c8dad910691283a0d:1447c104caa244d9a367549534e0b807
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/27/27.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/MCOT_Ch9_Logo.png",MCOTHD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/MCOT_Ch9_Logo.png",MCOTHD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=edef8ba979d64acea3c827dcd51d21ed:1c9f0222e49da66fc785376c0645d86d
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/30/30.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/MCOT_Ch9_Logo.png",Mono29
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/MCOT_Ch9_Logo.png",Mono29
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Mono_Plus_2019.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Mono29Plus
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Mono_Plus_2019.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Mono29Plus
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=072eeb02f6744f838fcc8f0ef36b312e:b797c12f2dd64728aae23fd3c8ef275c
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/109/109.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Nation_TV_Logo.svg/120px-Nation_TV_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",Nation_TV
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Nation_TV_Logo.svg/120px-Nation_TV_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",Nation_TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=88b44b9be186449ca5322053d975aa4c:b95b471541994278a1960fd4f85a7ee2
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/22/22.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/NBT2_HD_2025.svg/250px-NBT2_HD_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",NBT2HD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/NBT2_HD_2025.svg/250px-NBT2_HD_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",NBT2HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ca20a93cf8e3421dafbd5bdb1990081b:86ae86a7391c481ea93eecdb740f0a14
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/2/2.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a8/One_31_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ONE31HD
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a8/One_31_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ONE31HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6529c8cd99db4489bd237f616f37124b:b9d299ba9ea94fd2ac4a77e8966dd91e
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/31/31.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://play-lh.googleusercontent.com/nIlflYUFy5ZuYrIPR773PBs47gHHlYgNtjA29a3csucskfClZJ3vFYxSBkW1EC2Mco8MNbfAGDcdLBhbIC-c4A",PPTVHD
+#EXTINF:-1 group-title="Local" tvg-logo="https://play-lh.googleusercontent.com/nIlflYUFy5ZuYrIPR773PBs47gHHlYgNtjA29a3csucskfClZJ3vFYxSBkW1EC2Mco8MNbfAGDcdLBhbIC-c4A",PPTVHD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0aeffa7753674e77b99443fac7757b8a:b8c8a462008a40aa91823e0b02e8dd31
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/36/36.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://cms.dmpcdn.com/livetv/2022/02/10/e00c0e00-8a3c-11ec-8f9e-831d2ccecc69_webp_original.png",T_Sports7
+#EXTINF:-1 group-title="Local" tvg-logo="https://cms.dmpcdn.com/livetv/2022/02/10/e00c0e00-8a3c-11ec-8f9e-831d2ccecc69_webp_original.png",T_Sports7
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6187523f92b9475bb5b192f70cef1342:5119311f482144d58dacabc5bc1fa4ba
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/7/7.mpd
 
-#EXTINF:-1 group-title="LOCAL",ThairathTVHD
+#EXTINF:-1 group-title="Local",ThairathTVHD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4b2bff3e598043cfaf949305e3d153fa:545df84ff4c54af6b5385516e0f65956
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/32/32.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1f/TNN24_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",TNN24
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1f/TNN24_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",TNN24
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9ebedc957e934d2b9023e4e60b97af73:7bcb4363df74457bbafedec1a864e6b6
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/16/16.mpd
 
-#EXTINF:-1 group-title="LOCAL",TPBS
+#EXTINF:-1 group-title="Local",TPBS
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4d4426a505f64382a9841155d721cee6:0f4770219ccb4be5836a7517057e51c3
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/3/3.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/TPTV_logo_2014.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",TPTV
+#EXTINF:-1 group-title="Local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/TPTV_logo_2014.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",TPTV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5da46688fd1e4ed5b085a12519b9dc4e:fd07bcf33823447180f53f6540f74ccb
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/10/10.mpd
 
-#EXTINF:-1 group-title="LOCAL",True4U
+#EXTINF:-1 group-title="Local",True4U
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4eabd5db684248a98c5124fbb0687bde:d2f7a6f45b3c48678ca69c91d7823c25
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/24/24.mpd
 
-#EXTINF:-1 group-title="LOCAL" tvg-logo="https://play-lh.googleusercontent.com/GQRowCdsAEa6sePyfsd9TJXGJ50wV5IhRT3zXYx2nXlvABnSzHsqmUHlx9i9k8xIu5wmEp5nF8cgq4UuRZ4vSQ",Workpoint_TV
+#EXTINF:-1 group-title="Local" tvg-logo="https://play-lh.googleusercontent.com/GQRowCdsAEa6sePyfsd9TJXGJ50wV5IhRT3zXYx2nXlvABnSzHsqmUHlx9i9k8xIu5wmEp5nF8cgq4UuRZ4vSQ",Workpoint_TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8e66726c1191403588f95c0757613ff1:67c26ba7f9b84024944808e01bbe6f47
@@ -32519,81 +32564,37 @@ https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 
-#EXTINF:-1 group-title="MUSIK",IbizaTV
-https://wahyu1ptv.pages.dev/Ibiza.m3u8
-
-#EXTINF:-1 group-title="MUSIK",K-POP TV
-#EXTVLCOPT:http-user-agent=OTTNavigator/1.7.1.6 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://live.24hrkpop.com/hls/3/stream.m3u8
-
-#EXTINF:-1 group-title="MUSIK",MTV Hits
-http://iptv.prosto.tv:7000/ch126/video.m3u8
-
-#EXTINF:-1 group-title="MUSIK",Now 70s
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="MUSIK",NOW 80S
-https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="MUSIK",NOW ROCK
-https://amg01076-amg01076c3-mytvsuper-apac-7835.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s-mytvsuperapac/playlist.m3u8?ads.did=&ads.dnt=0&ads.us_privacy=0&ads.app_domain=&ads.app_name=myTV%20SUPER
-
-#EXTINF:-1 group-title="MUSIK",NOW ROCK 90S
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="MUSIK",RELOAD MUSIC
-http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
-
-#EXTINF:-1 group-title="MUSIK",Song TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://cdnjkt913.transvision.co.id:1000/live/master/100/4028c685840ff0490184560acf62436a/manifest.mpd
-
-#EXTINF:-1 group-title="MUSIK",SPIRIT TV
-https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
-
-#EXTINF:-1 group-title="MUSIK",Stingray Hit List
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=1388&livestream=1&live=1&app_bundle=com.plexapp.android&did=62274240-07e7-5d94-8dc8-ef68cf19e175&app_domain=app.plex.tv&app_name=plex&h=&w=&custom4=plex&gdpr=0&device_make=&device_model=&coppa=1&us_privacy=1---&custom_6=Xuew2uGdQ_xypyxEMpTm&custom_7=61aaa014784a2161d3caf7fd&is_lat=0
-
-#EXTINF:-1 group-title="MUSIK",Stingray Remember The '80s
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=1387&livestream=1&live=1&app_bundle=com.plexapp.android&did=62274240-07e7-5d94-8dc8-ef68cf19e175&app_domain=app.plex.tv&app_name=plex&h=&w=&custom4=plex&gdpr=0&device_make=&device_model=&coppa=1&us_privacy=1---&custom_6=Xuew2uGdQ_xypyxEMpTm&custom_7=61aa9f50784a2161d3caf7fb&is_lat=0
-
-#EXTINF:-1 group-title="MUSIK",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="MUSIK",XITE Hits
-https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.tc_string=%7BTC_STRING%7D&ads.coppa=0
-
-#EXTINF:-1 group-title="MY 🇲🇾",APETITO
+#EXTINF:-1 group-title="My 🇲🇾",APETITO
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",AURA
+#EXTINF:-1 group-title="My 🇲🇾",AURA
 https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",Berita RTM
+#EXTINF:-1 group-title="My 🇲🇾",Berita RTM
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd
 
-#EXTINF:-1 group-title="MY 🇲🇾",FITRAH
+#EXTINF:-1 group-title="My 🇲🇾",FITRAH
 https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",JR.
+#EXTINF:-1 group-title="My 🇲🇾",JR.
 https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",LEAD
+#EXTINF:-1 group-title="My 🇲🇾",LEAD
 https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",ROLL
+#EXTINF:-1 group-title="My 🇲🇾",ROLL
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",SNAP
+#EXTINF:-1 group-title="My 🇲🇾",SNAP
 https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="MY 🇲🇾",TV 1
+#EXTINF:-1 group-title="My 🇲🇾",TV 1
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 
-#EXTINF:-1 group-title="MY 🇲🇾",TV 2
+#EXTINF:-1 group-title="My 🇲🇾",TV 2
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd
 
-#EXTINF:-1 group-title="MY 🇲🇾",TV Okey
+#EXTINF:-1 group-title="My 🇲🇾",TV Okey
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd
 
 #EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="Myanmar",DVB TV (720p) [Geo-blocked]
@@ -38564,23 +38565,23 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
 #EXTINF:-1 tvg-id="SCTV16.vn@SD" tvg-logo="https://i.imgur.com/ldCYtvt.png" group-title="Vietnam Digital",SCTV16 (720p)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
 
-#EXTINF:-1 group-title="VOLLY",KTV SPORT
+#EXTINF:-1 group-title="Volly",KTV SPORT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b350000_t64MjQwcA==.m3u8
 
-#EXTINF:-1 group-title="VOLLY",SEA V CUP
+#EXTINF:-1 group-title="Volly",SEA V CUP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/31/31.mpd
 
-#EXTINF:-1 group-title="VOLLY",SPORT AR
+#EXTINF:-1 group-title="Volly",SPORT AR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/index.m3u8
 
-#EXTINF:-1 group-title="VOLLY",SPORTV 2
+#EXTINF:-1 group-title="Volly",SPORTV 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
-#EXTINF:-1 group-title="VOLLY",VNL
+#EXTINF:-1 group-title="Volly",VNL
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
