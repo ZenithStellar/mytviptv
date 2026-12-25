@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "3.33.17",
+  "versionCode": 183,
+  "versionName": "3.33.18",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Default User-Agent pinned back to the exact UA the paid provider gate accepts (fixed installation hash); per-install UA is only via a manual pick in Settings.",
-  "apkMd5": "42d63057369901c43020d806426a358b"
+  "notes": "Favourites fix: starring is now per entry (name + stream) instead of per stream URL, and duplicate rows that shared one stream across playlists are dropped, so unfavouriting one channel no longer clears the star on another channel with the same name.",
+  "apkMd5": "efaee836293c8d8f32ee4059627b6610"
 }
