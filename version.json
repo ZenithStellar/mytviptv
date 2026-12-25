@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "3.33.16",
+  "versionCode": 182,
+  "versionName": "3.33.17",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Default User-Agent is the 1.7.5.1 spaced form again, with a per-install hash generated on each device (the gate needs a hash in that shape).",
-  "apkMd5": "45256f19771d1ab2f3694b1a4afa9e79"
+  "notes": "Default User-Agent pinned back to the exact UA the paid provider gate accepts (fixed installation hash); per-install UA is only via a manual pick in Settings.",
+  "apkMd5": "42d63057369901c43020d806426a358b"
 }
