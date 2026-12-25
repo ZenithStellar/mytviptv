@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "3.33.15",
+  "versionCode": 181,
+  "versionName": "3.33.16",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Default User-Agent reverted to the 1.7.5.1 spaced form (OTT Navigator/1.7.5.1 (Linux; Android 11; ckfq9k)); the 1.7.7.1 default broke paid provider gates that expect that exact UA shape.",
-  "apkMd5": "5282da14608cbcd374d2550114bf0ea3"
+  "notes": "Default User-Agent is the 1.7.5.1 spaced form again, with a per-install hash generated on each device (the gate needs a hash in that shape).",
+  "apkMd5": "45256f19771d1ab2f3694b1a4afa9e79"
 }
