@@ -34246,7 +34246,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=1
 #EXTINF:-1 tvg-logo="https://kawanua.tv/wp/wp-content/themes/kawanua-tv/assets/img/ktv-color.png" group-title="TVKITKAT | Local Channels",Kawanua TV
 https://63b2dc7196c38.streamlock.net:1937/KAWANUATV/_definst_/myStream/chunklist_w552982770.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501284_tvchannels_v1.jpg" group-title="TVKITKAT | Entertainment & LifeStyle",Dens Life & Style (DensTV)
+#EXTINF:-1 tvg-id="" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Entertainment & LifeStyle",Dens Life & Style (DensTV)
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
@@ -34265,7 +34265,7 @@ https://d1p1siomv3cm7b.cloudfront.net/playlist_1280x720.m3u8
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206","user-agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206"}
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
 
-#EXTINF:-1 tvg-id="MDTV.id@HD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://thumbor.prod.vidiocdn.com/LCZH_yEBnTYEQzrU1pB7w7ev-Bw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/875/325605.png" group-title="TVKITKAT | Indonesia Channels",MDTV (DensTV)
+#EXTINF:-1 tvg-id="MDTV.id@HD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Indonesia Channels",MDTV (DensTV)
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h06/index.m3u8
@@ -34274,19 +34274,19 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h06/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://dedm91s0p00ib.cloudfront.net/smil:selangor/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png" group-title="TVKITKAT | Internet Radio",Hard Rock FM Surabaya
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Internet Radio",Hard Rock FM Surabaya
 https://stream.radiojar.com/yg8ne2v80k8uv
 
 #EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/06/IRADIO-LOGO-BAWAH-2022-WEB.png" group-title="TVKITKAT | Internet Radio",i-Radio Jogja
 https://stream.radiojar.com/hnf2cbv80k8uv
 
-#EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png" group-title="TVKITKAT | Internet Radio",Hard Rock FM Bali
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Internet Radio",Hard Rock FM Bali
 https://stream.radiojar.com/9k28wsbu5k8uv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/fishingtv.png" group-title="TVKITKAT | Knowledge and Documentary",Italian Fishing TV (1080p)
 https://fms.premio.link/fishingtv/tracks-v4a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="BTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://img.favpng.com/5/15/14/beritasatu-com-logo-beritasatu-media-holdings-news-png-favpng-ascxjWXRYnY9w2tGEsZusEmJa.jpg" group-title="TVKITKAT | Indonesia Channels",Berita Satu (DensTV)
+#EXTINF:-1 tvg-id="BTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Indonesia Channels",Berita Satu (DensTV)
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=true
@@ -34317,7 +34317,7 @@ https://live.cnbcindonesia.com/livecnbc/smil:cnbctv/playlist.m3u8
 #EXTINF:- tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Marriage-at-first-sight-logo-300x140.png/revision/latest?cb=20180809074751" group-title="TVKITKAT | Australia",Married At First Sight-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-mfs-nsa.m3u8
 
-#EXTINF:-1 tvg-id="auto.baby.shark.tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSk5u8qnZekBJlt1mpK1p4WqtmDfhTyPfABfWm7cN1BQ&s=10" group-title="TVKITKAT | Kids Channel",Baby Shark TV
+#EXTINF:-1 tvg-id="auto.baby.shark.tv" tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Kids Channel",Baby Shark TV
 https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/history.png" group-title="TVKITKAT | Australia",History-Geo
@@ -34326,7 +34326,7 @@ https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-chan
 #EXTINF:-1 tvg-logo="https://imageresizer.static9.net.au/FAvbwG4AstAvoVQfcmUI1PgACC0=/1920x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F04%2F685330%2Fcroppedlogo-5.png" group-title="TVKITKAT | Australia",Mystery & Paranormal-Geo
 https://csm-e-nineext2au-eb.bln1.yospace.com/csm/extlive/nnaprd01,prod-fast-channels-mystery-and-paranormal-nsa.m3u8
 
-#EXTINF:-1 tvg-id="tv5monde Style" tvg-name="tv5monde Style" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCCwY6zBSiMC5qVKl49fgTsGPaa26_D6h3movHHcSo3Q&s=10" group-title="TVKITKAT | Knowledge and Documentary",tv5monde STYLE
+#EXTINF:-1 tvg-id="tv5monde Style" tvg-name="tv5monde Style" tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Knowledge and Documentary",tv5monde STYLE
 http://ott.tv5monde.com/Content/HLS/Live/channel(style1)/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/WFN.png" group-title="TVKITKAT | Knowledge and Documentary",WFN
@@ -34335,5 +34335,5 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=wfn&chan
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Bassmaster.png" group-title="TVKITKAT | Knowledge and Documentary",Bassmaster
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/Bassmaster.m3u8
 
-#EXTINF:-1 tvg-logo="https://jitv.jogjaprov.go.id/assets/logo_jitv-d49121b3.png" group-title="TVKITKAT | Local Channels",JITV Jogja
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/mytv-logo.png" group-title="TVKITKAT | Local Channels",JITV Jogja
 https://jitv.jogjaprov.go.id/tv/stream/chunklist_w448928976.m3u8
