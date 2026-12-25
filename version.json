@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "3.33.19",
+  "versionCode": 185,
+  "versionName": "3.33.20",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "New RECENT category pinned under FAVOURITES: the last 5 channels you opened, most recent first.",
-  "apkMd5": "440dab73de5f3dfd3b4a87b8d137618e"
+  "notes": "Merge fix: a playlist source that fails 3 loads in a row is skipped automatically (named in the toast) instead of being retried every reload; a successful load clears the counter.",
+  "apkMd5": "6a392281223e4f649b5a5409f808784f"
 }
