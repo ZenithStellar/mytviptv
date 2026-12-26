@@ -1,7 +1,7 @@
 {
-  "versionCode": 188,
-  "versionName": "3.33.23",
+  "versionCode": 189,
+  "versionName": "3.33.24",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Player stack upgraded to media3 1.5.0 with an FFmpeg software decoder (Tiviate pattern): codecs the device hardware cannot decode now play via software instead of failing; compileSdk raised to 35.",
-  "apkMd5": "0884a5538fbd6569ffecd270276d1423"
+  "notes": "Stream networking moved to one shared OkHttp client (Tiviate pattern): session cookies replayed across hops, Basic login lifted from the URL, Digest auth on 401 and IPv4-first DNS now apply to playback automatically.",
+  "apkMd5": "3ec8216f973a9316feda2cdbaa8ed0c8"
 }
