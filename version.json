@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "3.33.32",
+  "versionCode": 198,
+  "versionName": "3.33.33",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Player menu sheet now scrolls when the screen is short (landscape) and closes with a tap outside the menu; the sheet no longer stays over picture-in-picture.",
-  "apkMd5": "a1d8c5fe339a3fdc775b628d44944581"
+  "notes": "Diagnostics report now records user actions (fullscreen, PiP, channel drawer, player menu) together with the screen size at each step, so screen-size reports include their own evidence.",
+  "apkMd5": "56ee22f610d04fa5e96b7793cc046a63"
 }
