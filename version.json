@@ -2,6 +2,6 @@
   "versionCode": 189,
   "versionName": "3.33.24",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Stream networking moved to one shared OkHttp client (Tiviate pattern): session cookies replayed across hops, Basic login lifted from the URL, Digest auth on 401 and IPv4-first DNS now apply to playback automatically.",
+  "notes": "Stream networking moved to one shared OkHttp client: session cookies replayed across redirects, Basic login lifted from the URL, Digest authentication on 401 and IPv4-first DNS now apply to playback automatically.",
   "apkMd5": "3ec8216f973a9316feda2cdbaa8ed0c8"
 }
