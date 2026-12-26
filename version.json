@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "3.33.20",
+  "versionCode": 186,
+  "versionName": "3.33.21",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Merge fix: a playlist source that fails 3 loads in a row is skipped automatically (named in the toast) instead of being retried every reload; a successful load clears the counter.",
-  "apkMd5": "6a392281223e4f649b5a5409f808784f"
+  "notes": "Per-provider User-Agent (Tiviate pattern): each playlist can have its own UA that overrides the global default for loads and playback; plus IPv4-first networking and automatic Digest authentication for providers that ask for it.",
+  "apkMd5": "c5b3ed38ca40767a81da9831cdc539d0"
 }
