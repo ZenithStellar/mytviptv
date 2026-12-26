@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "3.33.29",
+  "versionCode": 195,
+  "versionName": "3.33.30",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Aspect ratio fix: the FFmpeg software decoder is a fallback again (hardware decoding is preferred), which restores the correct picture shape on channels like TV3.",
-  "apkMd5": "74921c5256d2f4738feb355f6a0eafee"
+  "notes": "Anamorphic channels fixed: the display aspect ratio from the stream (sample aspect ratio) is now applied to the picture, so TV3 and similar channels show 16:9 without pillarboxing or stretching.",
+  "apkMd5": "e4c1868b52b6dd4c08ff2d992cb9642a"
 }
