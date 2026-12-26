@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "3.33.25",
+  "versionCode": 191,
+  "versionName": "3.33.26",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "New in-player menu: long-press the video or tap the list button in the control bar for favourites, audio and subtitle track picking, a sleep timer, channel reload and channel info.",
-  "apkMd5": "5f8559089de72aafcbcced9ee90a9e04"
+  "notes": "In-player menu polish: tap the video to open the menu, with a full channel list and the control bar reachable from it; the info card was removed.",
+  "apkMd5": "8180684538dbf02062cca9df71c7e0d8"
 }
