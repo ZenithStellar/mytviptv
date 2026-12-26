@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "3.33.34",
+  "versionCode": 200,
+  "versionName": "3.33.35",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixed the small video after exiting picture-in-picture while in fullscreen: the player surface was still sized to the PiP window and is now rebuilt on exit.",
-  "apkMd5": "0147fc342ed9997604c5a1b5d6bba5e8"
+  "notes": "Diagnostics now records the player container and surface size with every screen action and after each PiP-exit settle tick, so a small-video report shows exactly which dimension went wrong.",
+  "apkMd5": "08cb784e92185111d41c0957755d63ef"
 }
