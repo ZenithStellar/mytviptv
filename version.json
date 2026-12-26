@@ -1,7 +1,7 @@
 {
-  "versionCode": 196,
-  "versionName": "3.33.31",
+  "versionCode": 197,
+  "versionName": "3.33.32",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fully redesigned app icon and in-app brand mark: a futuristic dark-navy emblem with the Jalur Gemilang crescent and 14-point star inside a gold ring, with the flag ribbons and the MyTV IPTV wordmark.",
-  "apkMd5": "953d1b7123ec6c15076e2a81f7797a01"
+  "notes": "Player menu sheet now scrolls when the screen is short (landscape) and closes with a tap outside the menu; the sheet no longer stays over picture-in-picture.",
+  "apkMd5": "a1d8c5fe339a3fdc775b628d44944581"
 }
