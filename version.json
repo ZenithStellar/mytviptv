@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "3.33.28",
+  "versionCode": 194,
+  "versionName": "3.33.29",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "The in-player menu is now a non-blocking side panel over the video: it no longer covers the screen, it closes itself when the channel list opens (and vice versa), and every action closes it first.",
-  "apkMd5": "7e016b2b55379ed796f98f58978f9e34"
+  "notes": "Aspect ratio fix: the FFmpeg software decoder is a fallback again (hardware decoding is preferred), which restores the correct picture shape on channels like TV3.",
+  "apkMd5": "74921c5256d2f4738feb355f6a0eafee"
 }
