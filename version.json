@@ -1,7 +1,7 @@
 {
-  "versionCode": 186,
-  "versionName": "3.33.21",
+  "versionCode": 187,
+  "versionName": "3.33.22",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Per-provider User-Agent (Tiviate pattern): each playlist can have its own UA that overrides the global default for loads and playback; plus IPv4-first networking and automatic Digest authentication for providers that ask for it.",
-  "apkMd5": "c5b3ed38ca40767a81da9831cdc539d0"
+  "notes": "Default User-Agent now uses a per-install generated hash again (like the real app); providers that pin a specific hash can be given their own UA via the playlist UA field.",
+  "apkMd5": "c1363522b1ff621dd46faa57ceff75b0"
 }
