@@ -1,7 +1,7 @@
 {
-  "versionCode": 202,
-  "versionName": "3.33.37",
+  "versionCode": 203,
+  "versionName": "3.33.38",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Names editor: an optional toggle that hides quality tags such as (1080p), (720p) or (576i) in the channel list, with a live preview. Source markers like (rasmi), (Vision+), (NITRO), (PPV) and (ANTIK) are always kept.",
-  "apkMd5": "38e14037e93ef423dfaaab324e18abea"
+  "notes": "Fixes the names editor: the page now scrolls and the Save button stays pinned and reachable, and the settings and about dialogs fit the screen instead of using a fixed height.",
+  "apkMd5": "9ce7f79e6bd7d2d98a5105f339df6008"
 }
