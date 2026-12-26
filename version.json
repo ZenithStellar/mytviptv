@@ -1,7 +1,7 @@
 {
-  "versionCode": 204,
-  "versionName": "3.33.39",
+  "versionCode": 205,
+  "versionName": "3.33.40",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Per-channel buffer override: long-press any channel in the list (or in the landscape drawer) to pin its buffer profile to Fast, Cautious or Stable, or set it back to automatic. The learned profile stays the default and keeps learning in the background.",
-  "apkMd5": "893e04c83b31b446f938e5c96d64ea8b"
+  "notes": "Redesigned sleep timer: a proper page with a live countdown and preset rows, plus a chip over the video showing the time remaining, so it is always clear when a timer is armed. Presets are 15, 30, 45, 60 and 90 minutes.",
+  "apkMd5": "ef51b27834d4f01a697a74e3db5d03d9"
 }
