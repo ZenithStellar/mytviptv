@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "3.33.36",
+  "versionCode": 202,
+  "versionName": "3.33.37",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Player tools: display mode (Fit, Stretch, Fill, 16:9, 4:3), zoom (100-200%), playback speed (0.5x-2x) and a stats overlay showing codec, bitrate, buffer and dropped frames. All reachable from the player menu sheet and remembered between sessions.",
-  "apkMd5": "9f61ef2a458cc6fd0f614eb96b9c66f9"
+  "notes": "Names editor: an optional toggle that hides quality tags such as (1080p), (720p) or (576i) in the channel list, with a live preview. Source markers like (rasmi), (Vision+), (NITRO), (PPV) and (ANTIK) are always kept.",
+  "apkMd5": "38e14037e93ef423dfaaab324e18abea"
 }
