@@ -1,7 +1,7 @@
 {
-  "versionCode": 205,
-  "versionName": "3.33.40",
+  "versionCode": 207,
+  "versionName": "3.33.43",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Redesigned sleep timer: a proper page with a live countdown and preset rows, plus a chip over the video showing the time remaining, so it is always clear when a timer is armed. Presets are 15, 30, 45, 60 and 90 minutes.",
-  "apkMd5": "ef51b27834d4f01a697a74e3db5d03d9"
+  "notes": "Xtream improvements: the Playlists page now shows each account's live status (active, days left, connections in use) and a failing portal says why on screen. Optional movies and series loading for Xtream accounts, with an episode picker for series, and a what-is-on-now line for the channel you are watching.",
+  "apkMd5": "05f5e598de9901e3469d2f7be9d7e9dc"
 }
