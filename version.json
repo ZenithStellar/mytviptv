@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "3.33.27",
+  "versionCode": 193,
+  "versionName": "3.33.28",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Tap on the video in fullscreen shows the control bar again; the in-player menu opens by long-press on the video or the list button in the control bar.",
-  "apkMd5": "8abb56e5587b3728d0560178f9b787e5"
+  "notes": "The in-player menu is now a non-blocking side panel over the video: it no longer covers the screen, it closes itself when the channel list opens (and vice versa), and every action closes it first.",
+  "apkMd5": "7e016b2b55379ed796f98f58978f9e34"
 }
