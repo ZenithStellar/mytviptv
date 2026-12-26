@@ -1,7 +1,7 @@
 {
-  "versionCode": 187,
-  "versionName": "3.33.22",
+  "versionCode": 188,
+  "versionName": "3.33.23",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Default User-Agent now uses a per-install generated hash again (like the real app); providers that pin a specific hash can be given their own UA via the playlist UA field.",
-  "apkMd5": "c1363522b1ff621dd46faa57ceff75b0"
+  "notes": "Player stack upgraded to media3 1.5.0 with an FFmpeg software decoder (Tiviate pattern): codecs the device hardware cannot decode now play via software instead of failing; compileSdk raised to 35.",
+  "apkMd5": "0884a5538fbd6569ffecd270276d1423"
 }
