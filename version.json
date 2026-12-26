@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "3.33.35",
+  "versionCode": 201,
+  "versionName": "3.33.36",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Diagnostics now records the player container and surface size with every screen action and after each PiP-exit settle tick, so a small-video report shows exactly which dimension went wrong.",
-  "apkMd5": "08cb784e92185111d41c0957755d63ef"
+  "notes": "Player tools: display mode (Fit, Stretch, Fill, 16:9, 4:3), zoom (100-200%), playback speed (0.5x-2x) and a stats overlay showing codec, bitrate, buffer and dropped frames. All reachable from the player menu sheet and remembered between sessions.",
+  "apkMd5": "9f61ef2a458cc6fd0f614eb96b9c66f9"
 }
