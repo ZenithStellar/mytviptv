@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "3.33.43",
+  "versionCode": 208,
+  "versionName": "3.33.44",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Xtream improvements: the Playlists page now shows each account's live status (active, days left, connections in use) and a failing portal says why on screen. Optional movies and series loading for Xtream accounts, with an episode picker for series, and a what-is-on-now line for the channel you are watching.",
-  "apkMd5": "05f5e598de9901e3469d2f7be9d7e9dc"
+  "notes": "Design polish on the newer screens: a larger countdown that leads the sleep timer page, a clearly separated Turn off action, an obvious selected row, readable before-and-after preview pairs with a proper Save button, and a clearer account status with a coloured dot on every playlist card. Also restores the account status line that failed to ship in the previous build.",
+  "apkMd5": "a22f41dd4826c27eb3fab9bc4f69c2a0"
 }
