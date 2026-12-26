@@ -1,7 +1,7 @@
 {
-  "versionCode": 203,
-  "versionName": "3.33.38",
+  "versionCode": 204,
+  "versionName": "3.33.39",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixes the names editor: the page now scrolls and the Save button stays pinned and reachable, and the settings and about dialogs fit the screen instead of using a fixed height.",
-  "apkMd5": "9ce7f79e6bd7d2d98a5105f339df6008"
+  "notes": "Per-channel buffer override: long-press any channel in the list (or in the landscape drawer) to pin its buffer profile to Fast, Cautious or Stable, or set it back to automatic. The learned profile stays the default and keeps learning in the background.",
+  "apkMd5": "893e04c83b31b446f938e5c96d64ea8b"
 }
