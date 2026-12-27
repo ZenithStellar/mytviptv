@@ -1,7 +1,7 @@
 {
-  "versionCode": 217,
-  "versionName": "3.33.53",
+  "versionCode": 218,
+  "versionName": "3.33.54",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Privacy: the playlist address is no longer shown in toasts or error messages; loads and errors show a friendly label instead.",
-  "apkMd5": "cd8274f55eff6ff3d36857673ee91068"
+  "notes": "Privacy: playlist addresses are now hidden everywhere in Settings. Source cards show a masked entry, and the edit prompt no longer shows the current address (leave it empty to keep it).",
+  "apkMd5": "b4a0d7892c322af36f08dd8d10f95762"
 }
