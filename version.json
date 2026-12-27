@@ -1,7 +1,7 @@
 {
-  "versionCode": 208,
-  "versionName": "3.33.44",
+  "versionCode": 209,
+  "versionName": "3.33.45",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Design polish on the newer screens: a larger countdown that leads the sleep timer page, a clearly separated Turn off action, an obvious selected row, readable before-and-after preview pairs with a proper Save button, and a clearer account status with a coloured dot on every playlist card. Also restores the account status line that failed to ship in the previous build.",
-  "apkMd5": "a22f41dd4826c27eb3fab9bc4f69c2a0"
+  "notes": "Fixed a crash when loading a big Xtream provider: movies, series and the live list are now read as a stream, so a provider with tens of thousands of titles no longer runs out of memory. Everything still lands in the same groups.",
+  "apkMd5": "15aaad6381e2c0112973b92a68ac0dba"
 }
