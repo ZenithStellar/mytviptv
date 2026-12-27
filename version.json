@@ -1,7 +1,7 @@
 {
-  "versionCode": 215,
-  "versionName": "3.33.51",
+  "versionCode": 216,
+  "versionName": "3.33.52",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the player stayed half-height in portrait after exiting landscape fullscreen or PiP (restore height is now rotation-aware).",
-  "apkMd5": "f1feeb806a06ae39a5c3e3e261914fa3"
+  "notes": "Compulsory update: when a new version is available you can minimize the notice once; every launch after that requires updating before you can continue. Offline users are never locked out.",
+  "apkMd5": "349646170f3c6db51127f424c197f152"
 }
