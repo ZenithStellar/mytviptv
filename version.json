@@ -1,7 +1,7 @@
 {
-  "versionCode": 209,
-  "versionName": "3.33.45",
+  "versionCode": 210,
+  "versionName": "3.33.46",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Fixed a crash when loading a big Xtream provider: movies, series and the live list are now read as a stream, so a provider with tens of thousands of titles no longer runs out of memory. Everything still lands in the same groups.",
-  "apkMd5": "15aaad6381e2c0112973b92a68ac0dba"
+  "notes": "Each playlist card now shows what that source loaded - live, movies and series counts - so you can see at a glance whether movies and series are on without refreshing or opening anything.",
+  "apkMd5": "090e6de747913218735b841fc30ffe3d"
 }
