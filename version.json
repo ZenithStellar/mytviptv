@@ -1,7 +1,7 @@
 {
-  "versionCode": 211,
-  "versionName": "3.33.47",
+  "versionCode": 212,
+  "versionName": "3.33.48",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Pasting a provider link now tests the account first: the app asks the panel about the login and shows the result - active with days left and free slots, or the exact reason it is dead - before anything is saved.",
-  "apkMd5": "6a9c8dc306373e7ae2bc03b209ab95db"
+  "notes": "The player menu is now a broadcast-style OSD: a blue header bar with the channel and bitrate, full-width rows showing each setting's current value (audio, subtitles, sleep timer, buffer, display, zoom, speed), and cleaner channel list headers. All menu copy is now English.",
+  "apkMd5": "8aab3b64cfd8ff36d608a34b1db4d0ab"
 }
