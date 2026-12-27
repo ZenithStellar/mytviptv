@@ -1,7 +1,7 @@
 {
-  "versionCode": 216,
-  "versionName": "3.33.52",
+  "versionCode": 217,
+  "versionName": "3.33.53",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Compulsory update: when a new version is available you can minimize the notice once; every launch after that requires updating before you can continue. Offline users are never locked out.",
-  "apkMd5": "349646170f3c6db51127f424c197f152"
+  "notes": "Privacy: the playlist address is no longer shown in toasts or error messages; loads and errors show a friendly label instead.",
+  "apkMd5": "cd8274f55eff6ff3d36857673ee91068"
 }
