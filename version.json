@@ -1,7 +1,7 @@
 {
-  "versionCode": 213,
-  "versionName": "3.33.49",
+  "versionCode": 214,
+  "versionName": "3.33.50",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "The overall pass: every settings picker (display, zoom, speed, stats, buffer, audio, subtitles) now opens in the broadcast OSD style instead of the stock light dialog, the Settings rows are flat with dividers, and the last mixed-language copy is fixed.",
-  "apkMd5": "8aab3b64cfd8ff36d608a34b1db4d0ab"
+  "notes": "Update notices calm down: dismissing the update banner now keeps it dismissed across restarts until a genuinely newer version appears.",
+  "apkMd5": "d4c18f3cded3c70df33e11e75dba186e"
 }
