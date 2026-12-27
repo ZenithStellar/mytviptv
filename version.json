@@ -1,7 +1,7 @@
 {
-  "versionCode": 210,
-  "versionName": "3.33.46",
+  "versionCode": 211,
+  "versionName": "3.33.47",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "TV build synced to the phone source: Xtream live channels stream without running out of memory on big providers, plus optional movies and series with an episode picker, account status and loaded-content lines on each playlist card, the redesigned sleep timer, and what-is-on-now for Xtream channels.",
-  "apkMd5": "090e6de747913218735b841fc30ffe3d"
+  "notes": "Pasting a provider link now tests the account first: the app asks the panel about the login and shows the result - active with days left and free slots, or the exact reason it is dead - before anything is saved.",
+  "apkMd5": "6a9c8dc306373e7ae2bc03b209ab95db"
 }
