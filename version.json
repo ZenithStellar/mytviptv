@@ -1,7 +1,7 @@
 {
-  "versionCode": 212,
-  "versionName": "3.33.48",
+  "versionCode": 213,
+  "versionName": "3.33.49",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "The player menu is now a broadcast-style OSD: a blue header bar with the channel and bitrate, full-width rows showing each setting's current value (audio, subtitles, sleep timer, buffer, display, zoom, speed), and cleaner channel list headers. All menu copy is now English.",
+  "notes": "The overall pass: every settings picker (display, zoom, speed, stats, buffer, audio, subtitles) now opens in the broadcast OSD style instead of the stock light dialog, the Settings rows are flat with dividers, and the last mixed-language copy is fixed.",
   "apkMd5": "8aab3b64cfd8ff36d608a34b1db4d0ab"
 }
