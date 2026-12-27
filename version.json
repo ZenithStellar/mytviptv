@@ -2,6 +2,6 @@
   "versionCode": 210,
   "versionName": "3.33.46",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Each playlist card now shows what that source loaded - live, movies and series counts - so you can see at a glance whether movies and series are on without refreshing or opening anything.",
+  "notes": "TV build synced to the phone source: Xtream live channels stream without running out of memory on big providers, plus optional movies and series with an episode picker, account status and loaded-content lines on each playlist card, the redesigned sleep timer, and what-is-on-now for Xtream channels.",
   "apkMd5": "090e6de747913218735b841fc30ffe3d"
 }
