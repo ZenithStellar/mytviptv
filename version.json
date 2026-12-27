@@ -1,7 +1,7 @@
 {
-  "versionCode": 220,
-  "versionName": "3.33.56",
+  "versionCode": 221,
+  "versionName": "3.33.57",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytviptv/main/MyTV-IPTV.apk",
-  "notes": "Non-default playlist sources show their address again in Settings for easy checking and editing. The default playlist stays hidden.",
-  "apkMd5": "fcc98c088db262c031973c2dda386edb"
+  "notes": "New: paste a portal list (P: portal lines plus MAC lines) and each slot is converted into a playlist, checked for liveness, and can be loaded with a tap.",
+  "apkMd5": "3a56923facd834d8c1df3cef93727ba7"
 }
