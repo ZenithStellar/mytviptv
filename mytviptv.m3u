@@ -1472,7 +1472,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5128/default_primary.mpd
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimb2Cok9kzl56VkESuS1tFNY=AYpN/dash-wv/jitp-linearwm/1004/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41Ibg5eqU11mZcJOhXZcPeXAGljsJehacjGaP37Eh0u_0=xDVh/dash-wv/jitp-linearwm/1004/default_primary.mpd
 
 
 
@@ -1486,7 +1486,7 @@ https://linears2-playback.astro.com.my/vsg/41I3HRBWwWaTduC6uBKmgimb2Cok9kzl56VkE
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVZN0nRt7dX0NwIjEmZasnIg=Orw7/dash-wv/jitp-dashisowm/1000/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41E4ooxa3gWSYrqlrsMJ0JRkdlBgn0L5cEQ4hYPZugUpM=ydz5/dash-wv/jitp-dashisowm/1000/default_primary.mpd
 
 
 
@@ -1500,7 +1500,7 @@ https://linears2-playback.astro.com.my/vsg/41VDiW3pcLIOk2JR7WbJgbVZN0nRt7dX0NwIj
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41rYlZC_lpAoLiSUffLBvXPlWJFuy1gBJbHK4LVoOWJc0=NM_A/dash-wv/jitp-linearwm/2700/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/411HEvtw6dMOWxZxe444i95AaQfd0XGQzT-9IjWtCa9KI=_FBD/dash-wv/jitp-linearwm/2700/default_primary.mpd
 
 
 
@@ -2829,6 +2829,82 @@ https://n11.rcs.revma.com/nzgauqq1v7zuv
 
 
 #EXTINF:-1 tvg-id="Kool101.my" tvg-name="Kool 101 FM" group-title="Radio Malaysia" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/kool-101.png",Kool 101 FM
+
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FrKtC0NpB5ZmSBUWmZtAUn1sM1w_Owj9kNo-Xuc310Ak%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzg3MzhjNDA0LTMzODItNDgxMC04YWE3LTEwZjE3MjE2ZGRjZC9pbWFnZS8_dXBkYXRlZD0xNzAyNjMxMzU2MDAw.webp&w=750&q=100" group-title="Radio Malaysia",Slow Rock 90'
+https://stream.zeno.fm/hiut6cwfoneuv
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fv0G0z5HIjhNybkdJzkLl4uSR_Fr72eWbKEvZ7eqiM6c%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzQ3YTM4MWQ0LWM2NjgtNGFiNC04NGFmLWU1MTgzZmM0ZTA2NC9pbWFnZS8_dXBkYXRlZD0xNzA0OTgzODcxMDAw.webp&w=750&q=100" group-title="Radio Malaysia",DJ DUGEM
+https://stream.zeno.fm/ooaqxeogpfdvv
+
+#EXTINF:-1 tvg-logo="/api/logo/2d4c0977-40cf-4789-aad7-33704d37c8b8" group-title="Radio Malaysia",MIB radio
+https://stream.zeno.fm/bm557kzmr18uv
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Klate Kito
+https://radio.torutorubozu.online/stream/867d1fbe-e4de-483e-92aa-c61e902225ae
+
+#EXTINF:-1 group-title="Radio Malaysia",Impian FM
+https://radio.torutorubozu.online/stream/2ff7399f-bc43-4ea5-885b-15c915ce85f1
+
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" group-title="Radio Malaysia",REDfm
+https://22273.live.streamtheworld.com/RED_FMAAC.aac
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusYGyHO1SmhC2EZnxiKmaJOrBz0WaYzn04PhKXgJChNkDYFlu5RNxxk3p&s=10" group-title="Radio Malaysia",Stay.FM
+https://stayfm.com:8443/archive
+
+#EXTINF:-1 tvg-logo="/api/logo/e890270b-5023-49e1-9e74-4f215365347e" group-title="Radio Malaysia",TMM2 FM
+https://stream.zeno.fm/mq0pxfsf0chvv
+
+#EXTINF:-1 tvg-logo="/api/logo/21040bce-180b-4479-9f9b-ef71e4285d89" group-title="Radio Malaysia",BFM 89.9
+https://22253.live.streamtheworld.com/BFM_SC
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7mr6C53XYWJoBsWLkU873LZx6GjruZ4111A&usqp=CAU" group-title="Radio Malaysia",Ceritera FM
+https://radio.torutorubozu.online/stream/f3eff9f2-a907-47be-ac73-02621a7f162e
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" group-title="Radio Malaysia",LTR FM Radio Music
+https://stream.zeno.fm/p1ddt1trwchvv
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/dHDXas3CTU52dDLwT-Qd44DcwYQlGUEafEtZNhWc0xs/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMmZkNzg4YWEtNDlhYi00Zjc3LTllZmYtMDU1OTMyNGQyZDhlL2ltYWdlLz91PTE3NDUyMzUxMDUwMDA.webp" group-title="Radio Malaysia",Music Vault FM
+https://stream.zeno.fm/zqxbxkviipcvv
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtFms2E4wIYv9qfuFtZQzUBd5RinlGvaN5A&usqp=CAU" group-title="Radio Malaysia",Nasheed FM
+https://radio.torutorubozu.online/stream/b1eb158e-7a75-4ef1-b540-77435a3464e9
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FQPWwAYST1PLLnVKiDmft7aU5zIvvnpmWHliin96PyrI%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzA3ZDU5OTIyLTI1NWUtNGJlOS1hNjA3LWY0NzVkOTU5NDMxOS9pbWFnZS8_dXBkYXRlZD0xNzExOTYxNzY3MDAw.webp&w=1920&q=100" group-title="Radio Malaysia",ALL FM [91.9]
+https://stream.zeno.fm/srrbpsu3tbdvv
+
+#EXTINF:-1 tvg-logo="/api/logo/84cc6846-78d6-495d-bb11-0e5431f4d5db" group-title="Radio Malaysia",ANAstation
+https://stream.zeno.fm/tf79rp6qg48uv
+
+#EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" group-title="Radio Malaysia",FAKHRULNOIR FM
+https://stream.zeno.fm/z53ycf1iwhnvv
+
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Gempak+3GFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Radio Malaysia",Gempak 3GFM
+https://radio.torutorubozu.online/stream/5ee27890-5f0c-44dd-b67c-7dabd3da3998
+
+#EXTINF:-1 group-title="Radio Malaysia",LTFM Radio
+https://radio.torutorubozu.online/stream/4fd9514b-bbb3-4c40-bebb-3b522d98d224
+
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Radio Malaysia",MACCFM.my
+https://listen.radioking.com/radio/560261/stream/619850
+
+#EXTINF:-1 group-title="Radio Malaysia",PBN Radio Nurani
+https://stream.zeno.fm/2uyfsr25sm0uv
+
+#EXTINF:-1 tvg-logo="/api/logo/own-perlis-fm?1798278471" group-title="Radio Malaysia",Perlis FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC_SC
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Maya Online
+https://radio.torutorubozu.online/stream/10416299-9e1c-460c-a124-de7004c5f77c
+
+#EXTINF:-1 tvg-logo="/api/logo/eca3f904-c78f-4c5f-bdf9-98c24624a255" group-title="Radio Malaysia",Repair Segala
+https://stream.zeno.fm/0245ew03ekhvv
+
+#EXTINF:-1 tvg-logo="https://sorafm.website/__l5e/assets-v1/bfd2e52d-8bd3-4bc1-91bc-df59bc119b47/sora-wordmark.png" group-title="Radio Malaysia",SORAfm
+https://a2.asurahosting.com:7830/radio.mp3
+
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=suara+rakyat+fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Radio Malaysia",suara rakyat fm
+https://radio.torutorubozu.online/stream/d988f65f-4ff3-40a2-88c4-89603c08f4d2
 
 https://stream-us.rcs.revma.com/3930238mtd3vv
 
@@ -37552,7 +37628,7 @@ https://caonima.898757.xyz/l/GZb_Cg0zWT9N-9Bawx9_uBxhdtULp0_Q3RY4YwqW84ozsivHAku
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg-NWmnX2Pkk9DFLklCPTzVU=L-oE/dash-wv/jitp-dashisowm/601/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41Zp4L7SkyAiCnYSL9zxBSM4pqlG0OSnpEEM5RqJCxJmA=PNet/dash-wv/jitp-dashisowm/601/default_primary.mpd
 
 
 
@@ -37566,7 +37642,7 @@ https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg-NWmnX2Pkk9DFL
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg-NWmnX2Pkk9DFLklCPTzVU=L-oE/dash-wv/jitp-dashisowm/601/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41WLMm0zq-jWl6DrT7-x4OJDfmek6JnN4sRt9_MH7m6-E=6sXn/dash-wv/jitp-dashisowm/601/default_primary.mpd
 
 
 
@@ -37668,7 +37744,7 @@ https://mvts.live/zes-premier2
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41NpVfsc6YNtKZEa8KHHpMnWQPZVGDMWjJOTB1h_3_McA=R-Yd/dash-wv/jitp-dashisowm/2104/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41EeTY1xEozLN9Btg1xCYKrlgfcsM8CfQLE1TQfk4m0-Y=Nk7p/dash-wv/jitp-dashisowm/2104/default_primary.mpd
 
 
 
@@ -42898,7 +42974,7 @@ https://linears2-playback.astro.com.my/vsg/41p5A1pZ7IIoLnkqA1LyE8S7xsoorgot7bUYb
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
-https://linears2-playback.astro.com.my/vsg/41TcMck8usDk7LKzlq1eJHg-NWmnX2Pkk9DFLklCPTzVU=L-oE/dash-wv/jitp-dashisowm/601/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41WLMm0zq-jWl6DrT7-x4OJDfmek6JnN4sRt9_MH7m6-E=6sXn/dash-wv/jitp-dashisowm/601/default_ott.mpd
 
 
 
