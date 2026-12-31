@@ -77351,7 +77351,7 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="ntv.al@SD" tvg-logo="https://i.imgur.com/gtZLzxq.png" group-title="Albania",NTV (720p)
+#EXTINF:-1 tvg-id="ntv.al@SD" tvg-logo="https://i.imgur.com/gtZLzxq.png" group-title="International",NTV (720p)
 
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 
@@ -77989,13 +77989,13 @@ https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/
 
 
 
-#EXTINF:-1 tvg-id="ava.news" tvg-logo="https://en.wikipedia.org/wiki/AVA_Media#/media/File:AVAMedialogo.jpg" group-title="AVA",AVA News
+#EXTINF:-1 tvg-id="ava.news" tvg-logo="https://en.wikipedia.org/wiki/AVA_Media#/media/File:AVAMedialogo.jpg" group-title="News & Documentary",AVA News
 
 https://ava001.xyz/upload/images/720.m3u8
 
 
 
-#EXTINF:-1 group-title="Avatar The Legend",AVATAR 1 - THE LAST AIRBENDER (AANG)
+#EXTINF:-1 group-title="On demand",AVATAR 1 - THE LAST AIRBENDER (AANG)
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 
@@ -78003,7 +78003,7 @@ https://filmovie.github.io/oq90jy/fmtvonytq996/fm.m3u8
 
 
 
-#EXTINF:-1 group-title="Avatar The Legend",AVATAR 2 - WARIOS
+#EXTINF:-1 group-title="On demand",AVATAR 2 - WARIOS
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 
@@ -78011,7 +78011,7 @@ https://filmovie.github.io/oq90jy/fmtvonytq996/fm0.m3u8
 
 
 
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" http-referrer="https://cool-tv.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Axn Group",AXN Spin (Romanian Subs)
+#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" http-referrer="https://cool-tv.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Entertainment",AXN Spin (Romanian Subs)
 
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 
@@ -78051,7 +78051,7 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/manifest.mpd
 
 
 
-#EXTINF:-1 group-title="Bangladesh",Cartoon Network (Pakistan)
+#EXTINF:-1 group-title="Kids",Cartoon Network (Pakistan)
 
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 
@@ -78177,13 +78177,13 @@ https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
 
 
 
-#EXTINF:-1 group-title="Basket",AYM SPORT
+#EXTINF:-1 group-title="Sports",AYM SPORT
 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5106
 
 
 
-#EXTINF:-1 group-title="Basket",BEK TV Sports West
+#EXTINF:-1 group-title="Sports",BEK TV Sports West
 
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 
@@ -80061,7 +80061,7 @@ https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
 
 
 
-#EXTINF:-1 group-title="Chile",Modern Marvels
+#EXTINF:-1 group-title="News & Documentary",Modern Marvels
 
 https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
 
@@ -81061,19 +81061,19 @@ https://mvts.live/zes-qj
 
 
 
-#EXTINF:-1 group-title="Club Soccer Fan TV",FC Barca TV English
+#EXTINF:-1 group-title="Sports",FC Barca TV English
 
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Club Soccer Fan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Inter_TV_-_Logo_2021.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",InterTV
+#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Inter_TV_-_Logo_2021.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",InterTV
 
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 
 
 
-#EXTINF:-1 group-title="Club Soccer Fan TV",Real Madrid TV English
+#EXTINF:-1 group-title="Sports",Real Madrid TV English
 
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 
@@ -81121,13 +81121,13 @@ https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
 
 
 
-#EXTINF:-1 group-title="Comedy Channels",AFV (720p)
+#EXTINF:-1 group-title="Comedy",AFV (720p)
 
 https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Comedy Channels",Anger Management Channel (1080p)
+#EXTINF:-1 group-title="Comedy",Anger Management Channel (1080p)
 
 https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8
 
@@ -82127,13 +82127,13 @@ http://tshift-1.telecoma.tv/sts/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="Viutv6" group-title="Fifa Asian Cup 2026",Viutv6
+#EXTINF:-1 tvg-id="" tvg-name="Viutv6" group-title="Sports",Viutv6
 
 http://120.234.44.98:18180/TV00000000000000000084@HHZT
 
 
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/40/2/star-channel-logo-png_seeklogo-403871.png" group-title="Finland",Star Channel (Finland)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/40/2/star-channel-logo-png_seeklogo-403871.png" group-title="International",Star Channel (Finland)
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
@@ -84693,7 +84693,7 @@ https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f
 
 
 
-#EXTINF:-1 group-title="Indian Mix",Raj TV
+#EXTINF:-1 group-title="International",Raj TV
 
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
 
@@ -85457,7 +85457,7 @@ https://flv.intechmedia.net/live/ch107.m3u8?|user-agent=YouTV/1.5.6-prod.release
 
 
 
-#EXTINF:-1 tvg-id="astro401" group-title="Indonesia Sinetron" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania
+#EXTINF:-1 tvg-id="astro401" group-title="Indonesia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
@@ -85477,7 +85477,7 @@ http://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKL
 
 
 
-#EXTINF:-1 tvg-id="astro400" group-title="Indonesia Sinetron" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",113 Astro Aura
+#EXTINF:-1 tvg-id="astro400" group-title="Indonesia" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",113 Astro Aura
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 
@@ -85503,7 +85503,7 @@ https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 
 
 
-#EXTINF:-1 group-title="Ion Group" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/ION_Mystery_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION Mysteries (B)
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/ION_Mystery_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION Mysteries (B)
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 
@@ -85513,7 +85513,7 @@ https://e6a37b24.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVF
 
 
 
-#EXTINF:-1 group-title="Ion Group" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/Ion_Plus_2024.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION PLUS (A)
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/Ion_Plus_2024.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION PLUS (A)
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 
@@ -85523,7 +85523,7 @@ https://9c428b4b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVF
 
 
 
-#EXTINF:-1 group-title="Ion Group" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION TV (B)
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ION TV (B)
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 
@@ -85533,19 +85533,19 @@ https://live-manifest.production-public.tubi.io/live/cadd5511-0fda-4045-94b6-4dd
 
 
 
-#EXTINF:-1 group-title="Iran",247 Box TV
+#EXTINF:-1 group-title="International",247 Box TV
 
 https://hls.247box.live/hls/stream.m3u8
 
 
 
-#EXTINF:-1 group-title="Iran",4 Music
+#EXTINF:-1 group-title="International",4 Music
 
 https://musichls.persiana.live/hls/stream.m3u8
 
 
 
-#EXTINF:-1 group-title="Iran",Afra Film
+#EXTINF:-1 group-title="International",Afra Film
 
 https://afrafhls.wns.live/hls/stream.m3u8
 
@@ -86407,13 +86407,13 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 
 
 
-#EXTINF:-1 group-title="Kenya",Akili Kids! (720p)
+#EXTINF:-1 group-title="International",Akili Kids! (720p)
 
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Kenya",Inooro TV
+#EXTINF:-1 group-title="International",Inooro TV
 
 https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
 
@@ -86855,7 +86855,7 @@ https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 
 
 
-#EXTINF:-1 group-title="Lain-lain",PORTO SP
+#EXTINF:-1 group-title="Sports",PORTO SP
 
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 
@@ -86905,13 +86905,13 @@ http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 
 
 
-#EXTINF:-1 group-title="Liga Eropa",LIGA CHAMPIONS
+#EXTINF:-1 group-title="Sports",LIGA CHAMPIONS
 
 https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
 
 
 
-#EXTINF:-1 group-title="Liga Eropa",LIVE FOOTBALL
+#EXTINF:-1 group-title="Sports",LIVE FOOTBALL
 
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
@@ -87589,7 +87589,7 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 
 
-#EXTINF:-1 tvg-name="MBC Action" group-title="Mbc/Osn/Rotana" tvg-logo="https://i.imgur.com/OWZAghw.png",MBC Action
+#EXTINF:-1 tvg-name="MBC Action" group-title="Movies" tvg-logo="https://i.imgur.com/OWZAghw.png",MBC Action
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 
@@ -87599,7 +87599,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da
 
 
 
-#EXTINF:-1 tvg-name="MBC 2" group-title="Mbc/Osn/Rotana",MBC 2
+#EXTINF:-1 tvg-name="MBC 2" group-title="Movies",MBC 2
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 
@@ -87609,7 +87609,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eec
 
 
 
-#EXTINF:-1 tvg-name="MBC Max HD" group-title="Mbc/Osn/Rotana",MBC Max HD
+#EXTINF:-1 tvg-name="MBC Max HD" group-title="Movies",MBC Max HD
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 
@@ -87619,7 +87619,7 @@ https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-max/b628d2bbaee0431a1785996
 
 
 
-#EXTINF:-1  tvg-id="97072" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='6318766'&EntityType='Item'&EntityId='97072'&Width=193&Height=249" group-title="Mediacorp SG",CNA
+#EXTINF:-1  tvg-id="97072" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='6318766'&EntityType='Item'&EntityId='97072'&Width=193&Height=249" group-title="International",CNA
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 
@@ -87631,7 +87631,7 @@ https://tglmp03.akamaized.net/out/v1/f97b5eedb5ec4b4ea770859bd4e9d28e/manifest.m
 
 
 
-#EXTINF:-1  tvg-id="97098" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='6318760'&EntityType='Item'&EntityId='97098'&Width=356&Height=250" group-title="Mediacorp SG", Channel 5
+#EXTINF:-1  tvg-id="97098" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='6318760'&EntityType='Item'&EntityId='97098'&Width=356&Height=250" group-title="International", Channel 5
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 
@@ -88451,7 +88451,7 @@ http://181.78.106.127:5000/play/ca064/index.m3u8
 
 
 
-#EXTINF:-1 group-title="Moto Gp-F1",MOTORVISION+ HD
+#EXTINF:-1 group-title="Sports",MOTORVISION+ HD
 
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 
@@ -88459,7 +88459,7 @@ http://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8?app_type=web&userid=lite
 
 
 
-#EXTINF:-1 group-title="Moto Gp-F1",RACER TV
+#EXTINF:-1 group-title="Sports",RACER TV
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 
@@ -88467,7 +88467,7 @@ https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/p
 
 
 
-#EXTINF:-1 group-title="Moto Gp-F1",RACING TV
+#EXTINF:-1 group-title="Sports",RACING TV
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 
@@ -88745,7 +88745,7 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 
 
 
-#EXTINF:-1 group-title="Nigeria",Approval TV (720p)
+#EXTINF:-1 group-title="International",Approval TV (720p)
 
 https://live.approvaltv.com/approvaltv/index.m3u8
 
@@ -89375,7 +89375,7 @@ https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 
 
 
-#EXTINF:-1 group-title="Pakistan",24 News HD
+#EXTINF:-1 group-title="International",24 News HD
 
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 
@@ -89619,19 +89619,19 @@ https://raphls.persiana.live/hls/stream.m3u8
 
 
 
-#EXTINF:-1 group-title="Philippines",Abante TV (1080p)
+#EXTINF:-1 group-title="International",Abante TV (1080p)
 
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Philippines",Bilyonaryo News Channel (1080p) [Geo-blocked]
+#EXTINF:-1 group-title="International",Bilyonaryo News Channel (1080p) [Geo-blocked]
 
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Philippines",INTRAVEL (1080p)
+#EXTINF:-1 group-title="International",INTRAVEL (1080p)
 
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 
@@ -89679,7 +89679,7 @@ http://136.239.173.2:6610/001/2/ch00000090990000001286/manifest.mpd?AuthInfo=v87
 
 
 
-#EXTINF:-1 tvg-id="PolimerTV.in@SD" group-title="Pishow TV" tvg-logo="https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",Polimer TV
+#EXTINF:-1 tvg-id="PolimerTV.in@SD" group-title="International" tvg-logo="https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",Polimer TV
 
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
 
@@ -89815,25 +89815,25 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 
 
 
-#EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="Qatar",Qatar Television (1080p)
+#EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="International",Qatar Television (1080p)
 
 https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-logo="https://i.imgur.com/iWJxDUm.png" group-title="Qatar",Qatar Television 2 (1080p)
+#EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-logo="https://i.imgur.com/iWJxDUm.png" group-title="International",Qatar Television 2 (1080p)
 
 https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" group-title="Qatar",Qatar The Holy Quran
+#EXTINF:-1 tvg-id="" group-title="International",Qatar The Holy Quran
 
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 
 
 
-#EXTINF:-1 group-title="Rakuten TV UK" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Popcornflixlogo21.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Pop Flix
+#EXTINF:-1 group-title="On demand" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Popcornflixlogo21.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Pop Flix
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 
@@ -89915,19 +89915,19 @@ https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8
 
 
 
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" group-title="Romania",FILMBOX+ Comedy Romania
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" group-title="Movies",FILMBOX+ Comedy Romania
 
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Romania",FILMBOX+ Hits Romania (576p)
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Movies",FILMBOX+ Hits Romania (576p)
 
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="Romania",FILMBOX+ Love & Crime Romania
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Romania" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="Movies",FILMBOX+ Love & Crime Romania
 
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 
@@ -91213,13 +91213,13 @@ https://m3uplay.com/stream.m3u8?id=mytoonz|Referer=https://m3uplay.com/
 
 
 
-#EXTINF:-1 group-title="South Africa",1KZN TV (576p)
+#EXTINF:-1 group-title="International",1KZN TV (576p)
 
 https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="South Africa",Cape Town TV (576p)
+#EXTINF:-1 group-title="International",Cape Town TV (576p)
 
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 
@@ -92239,19 +92239,19 @@ https://jmp2.uk/plu-690488f374601d957af0106b.m3u8
 
 
 
-#EXTINF:- group-title="Taiwan Channel",SET Drama Channel (三立戲劇台)
+#EXTINF:- group-title="International",SET Drama Channel (三立戲劇台)
 
 http://61.221.215.25:8800/hls/41/index.m3u8
 
 
 
-#EXTINF:- group-title="Taiwan Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/TTV_Home_Channel_with_HD_2016.png/revision/latest?cb=20200630083357",TTV Main Channel
+#EXTINF:- group-title="International" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/TTV_Home_Channel_with_HD_2016.png/revision/latest?cb=20200630083357",TTV Main Channel
 
 http://211.72.174.95:8112/0.ts
 
 
 
-#EXTINF:-1 group-title="Taiwan Channel",CTV CLASSIC TAIWAN HD
+#EXTINF:-1 group-title="International",CTV CLASSIC TAIWAN HD
 
 http://74.91.26.218:82/live/ctvjd.m3u8
 
@@ -92859,13 +92859,13 @@ https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809
 
 
 
-#EXTINF:-1 tvg-id="ABC.Australia.id" tvg-name="ABCAustralia.id" group-title="TransVision Digital" tvg-logo="https://mimipipi22.github.io/logo/international/abcaustralia.jpg",ABCAustralia.id
+#EXTINF:-1 tvg-id="ABC.Australia.id" tvg-name="ABCAustralia.id" group-title="International" tvg-logo="https://mimipipi22.github.io/logo/international/abcaustralia.jpg",ABCAustralia.id
 
 https://cdnjktidc01.transvision.co.id/epyc-tx01/dash/QUJDIEF1c3RyYWxpYQ/manifest.mpd
 
 
 
-#EXTINF:-1 tvg-id="CGTN.Documentary.id" tvg-name="CGTN Documentary" group-title="TransVision Digital" tvg-logo="https://mimipipi22.github.io/logo/knowledge/cgtndoc.jpg",CGTN Documentary
+#EXTINF:-1 tvg-id="CGTN.Documentary.id" tvg-name="CGTN Documentary" group-title="International" tvg-logo="https://mimipipi22.github.io/logo/knowledge/cgtndoc.jpg",CGTN Documentary
 
 https://cdnjktidc01.transvision.co.id/epyc-tx01/dash/Q0dUTiBEb2N1bWVudGFyeQ/manifest.mpd
 
@@ -100517,7 +100517,7 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 
 
-#EXTINF:-1 tvg-id="VTV2.vn@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png" group-title="Vtv Vietnam",VTV2 HD (1080p)
+#EXTINF:-1 tvg-id="VTV2.vn@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png" group-title="Vietnam",VTV2 HD (1080p)
 
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
 
@@ -100739,19 +100739,19 @@ https://da86m1sqpm3o0.cloudfront.net/260723/smil:zeetelugu.smil/index.m3u8
 
 
 
-#EXTINF:-1 group-title="☆Olahraga☆",DZ COMBAT
+#EXTINF:-1 group-title="Sports",DZ COMBAT
 
 https://stitcher.pluto.tv/stitch/hls/channel/64df7ab4dfa32400083c517blivestitch/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=f9f2b24b-6a97-11ef-9ed7-d66fb14cb385&profilesFromStream=true
 
 
 
-#EXTINF:-1 group-title="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/AnimeCentral.PNG/250px-AnimeCentral.PNG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", TCL ANIME
+#EXTINF:-1 group-title="Kids" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/AnimeCentral.PNG/250px-AnimeCentral.PNG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", TCL ANIME
 
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88884642/hls/master.m3u8?declaredCC1Language=en&ads.xumo_channelId=88884642&ads.xumo_streamId=88884642&ads.channelId=88884642&ads.channelName=tclanime_us&ads.csid=tcl2_us_tclanime_ssai&ads.caid=tclanime&ads.genre=Anime&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_coppa=0&ads._fw_h_x_country=US&ads.xumo_contentId=4387&ads.xumo_contentName=TCLHunterxHunter&ads.xumo_providerId=4387&ads.xumo_providerName=TCLHunterxHunter&ads.xumo_channelName=TCLHunterxHunter&includeAssetTags=true&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
 
 
 
-#EXTINF:-1 group-title="" tvg-logo="https://i.imgur.com/3wqeGXM.png",FILMRISE ANIME
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/3wqeGXM.png",FILMRISE ANIME
 
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814508/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814508&ads.xumo_streamId=88814508&declaredCC1Language=en&ads.caid=FilmriseAnime&ads.csid=tcl2_us_filmriseanime_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=260&ads.xumo_contentName=FilmriseAnime&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmriseAnime&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
 
