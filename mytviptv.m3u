@@ -45028,6 +45028,9 @@ https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd
 
 #EXTINF:-1 tvg-id="Channel Jowo" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png" group-title="Movies",Channel Jowo (DensTV)
 
+
+#EXTINF:-1 tvg-id="41" tvg-name="HBO FAMILIY" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_qqui53si/landscape_carousel_hdpi.webp" group-title="Movies",HBO FAMILIY
+https://thunderbolt.web.id/live/gratis/123/41.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 
 #EXTVLCOPT:http-origin=https://www.dens.tv
@@ -101879,9 +101882,6 @@ https://thunderbolt.web.id/live/gratis/123/17.m3u8
 
 #EXTINF:-1 tvg-id="18" tvg-name="TRANS TV ITV" tvg-logo="https://thumbor.prod.vidiocdn.com/NK4FDuTsmSh5KibVRH61dJRuXGM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg" group-title="LIVE TV",TRANS TV ITV
 https://thunderbolt.web.id/live/gratis/123/18.m3u8
-
-#EXTINF:-1 tvg-id="41" tvg-name="HBO FAMILIY" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_qqui53si/landscape_carousel_hdpi.webp" group-title="LIVE TV",HBO FAMILIY
-https://thunderbolt.web.id/live/gratis/123/41.m3u8
 
 #EXTINF:-1 tvg-id="20" tvg-name="NATGEO WILD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AG-FgCWMpjeISGuyR8wE7niOeNm9PXr4ZnQvUAKh-DiA2Xg_mRBp3GEJ&s=10" group-title="LIVE TV",NATGEO WILD
 https://thunderbolt.web.id/live/gratis/123/20.m3u8
